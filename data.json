@@ -1,6 +1,6 @@
 {
   "site_title": "懸賞応募ダッシュボード",
-  "updated_at": "2026-11-29 23:59",
+  "updated_at": "2026-11-30 00:15",
   "next_run": "毎日 20:00",
   "items": [
     {
@@ -9,7 +9,9 @@
       "organizer": "モランボン",
       "prize": "スンドゥブチゲ 3種セット",
       "category": "食品・お酒",
-      "status": "当落待ち"
+      "status": "当落待ち",
+      "ship_label": "2026年12月中旬",
+      "result_note": "当選者の発表は賞品の発送をもって（発送開始は12月中旬予定）"
     },
     {
       "id": "2026-11-08-02",
@@ -17,7 +19,9 @@
       "organizer": "JA全農茨城",
       "prize": "新米ふくまる 5kg",
       "category": "食品・お酒",
-      "status": "当落待ち"
+      "status": "当落待ち",
+      "ship_label": "2026年12月上旬",
+      "result_note": "当選120名に12月上旬より順次賞品を発送（当選発表は発送をもって）"
     },
     {
       "id": "2026-11-08-03",
@@ -25,7 +29,8 @@
       "organizer": "CREA WEB",
       "prize": "BRUNO オートクックポット",
       "category": "家電・生活",
-      "status": "当落待ち"
+      "status": "当落待ち",
+      "result_note": "応募記事ページが終了しており発送時期を確認できず（発送をもって発表）"
     },
     {
       "id": "2026-11-08-04",
@@ -33,7 +38,8 @@
       "organizer": "朝日新聞 Reライフ",
       "prize": "JTBトラベルギフト 5万円分",
       "category": "その他",
-      "status": "当落待ち"
+      "status": "当落待ち",
+      "result_note": "応募ページのURLが残っておらず発送時期を確認できず（発送をもって発表）"
     },
     {
       "id": "2026-11-08-05",
@@ -41,7 +47,8 @@
       "organizer": "JEMA「炊飯器の日」",
       "prize": "パナソニック 最上位 ビストロ炊飯器（白）",
       "category": "家電・生活",
-      "status": "当落待ち"
+      "status": "当落待ち",
+      "result_note": "公式キャンペーンページに発送時期の記載なし（賞品の発送をもって発表）"
     },
     {
       "id": "2026-11-08-06",
@@ -49,7 +56,8 @@
       "organizer": "カンフェティ",
       "prize": "展覧会招待券：オルセー美術館展",
       "category": "テーマパーク・鑑賞",
-      "status": "当落待ち"
+      "status": "当落待ち",
+      "result_note": "当選者の発表は招待券の発送をもって（発送時期の記載なし）"
     },
     {
       "id": "2026-11-08-07",
@@ -57,7 +65,8 @@
       "organizer": "カンフェティ",
       "prize": "展覧会招待券：東郷青児展",
       "category": "テーマパーク・鑑賞",
-      "status": "当落待ち"
+      "status": "当落待ち",
+      "result_note": "当選者の発表は招待券の発送をもって（発送時期の記載なし）"
     },
     {
       "id": "2026-11-08-08",
@@ -65,7 +74,8 @@
       "organizer": "カンフェティ",
       "prize": "展覧会招待券：ニコライ・アストルップ展",
       "category": "テーマパーク・鑑賞",
-      "status": "当落待ち"
+      "status": "当落待ち",
+      "result_note": "当選者の発表は招待券の発送をもって（発送時期の記載なし）"
     },
     {
       "id": "2026-11-08-09",
@@ -73,7 +83,8 @@
       "organizer": "カンフェティ",
       "prize": "展覧会招待券：ヤマザキマリの世界展",
       "category": "テーマパーク・鑑賞",
-      "status": "当落待ち"
+      "status": "当落待ち",
+      "result_note": "当選者の発表は招待券の発送をもって（発送時期の記載なし）"
     },
     {
       "id": "2026-11-08-10",
@@ -81,7 +92,9 @@
       "organizer": "ハウス食品",
       "prize": "アンバサダーホテル ランチ＆ランド ペアチケット",
       "category": "テーマパーク・鑑賞",
-      "status": "当落待ち"
+      "status": "当落待ち",
+      "ship_label": "2026年11月下旬以降",
+      "result_note": "賞品の発送は2026年11月下旬以降（当選発表は発送をもって）"
     },
     {
       "id": "2026-11-08-11",
@@ -89,7 +102,9 @@
       "organizer": "新菱冷熱",
       "prize": "ペアパークチケット",
       "category": "テーマパーク・鑑賞",
-      "status": "当落待ち"
+      "status": "当落待ち",
+      "ship_label": "2026年12月下旬",
+      "result_note": "賞品の発送は2026年12月下旬予定（当選発表は発送をもって）"
     },
     {
       "id": "2026-11-09-01",
@@ -117,7 +132,7 @@
       "prize": "サーモス「＆ONDO」起毛どこでもソックス クルー丈",
       "category": "家電・生活",
       "deadline": "2026-12-13 23:59",
-      "result_note": "当選者の発表は発送をもって代えさせていただきます",
+      "result_note": "当選者の発表は発送をもって代えさせていただきます／発送時期の記載なし",
       "slots": "3名",
       "status": "当落待ち",
       "url": "https://crea.bunshun.jp/articles/-/60764"
@@ -129,7 +144,7 @@
       "prize": "EPOLIS リッチグロウパック ワイドスパチュラ付き",
       "category": "その他",
       "deadline": "2026-11-22 23:59",
-      "result_note": "当選者の発表は発送をもって代えさせていただきます",
+      "result_note": "当選者の発表は発送をもって代えさせていただきます／応募記事ページ終了のため発送時期を確認できず",
       "slots": "3名",
       "status": "当落待ち",
       "url": "https://crea.bunshun.jp/articles/-/60508"
@@ -141,7 +156,7 @@
       "prize": "貝印 SELECT100 スライサー（厚み調整機能付き）",
       "category": "家電・生活",
       "deadline": "2026-11-15 23:59",
-      "result_note": "当選者の発表は発送をもって代えさせていただきます",
+      "result_note": "当選者の発表は発送をもって代えさせていただきます／応募記事ページ終了のため発送時期を確認できず",
       "slots": "3名",
       "status": "当落待ち",
       "url": "https://crea.bunshun.jp/articles/-/60430"
@@ -153,7 +168,7 @@
       "prize": "岡本翔子『ムーンカレンダー 2027』",
       "category": "その他",
       "deadline": "2026-12-06 23:59",
-      "result_note": "当選者の発表は発送をもって代えさせていただきます",
+      "result_note": "当選者の発表は発送をもって代えさせていただきます／発送時期の記載なし",
       "slots": "5名",
       "status": "当落待ち",
       "url": "https://crea.bunshun.jp/articles/-/60676"
@@ -185,7 +200,7 @@
       "prize": "料亭の味 フリーズドライつぶみそ ボトル（1,124名）",
       "category": "食品・お酒",
       "deadline": "2026-11-15 23:59",
-      "result_note": "当選発表は賞品の発送をもって代え（当選連絡ありの企画を除く）",
+      "result_note": "当選発表は賞品の発送をもって代え（当選連絡ありの企画を除く）／応募フォーム終了のため発送時期を確認できず",
       "status": "当落待ち",
       "url": "https://marukome-campaign.jp/@2026ekimiso"
     },
@@ -196,7 +211,7 @@
       "prize": "スチューベン 2kg（5名・クイズ）",
       "category": "食品・お酒",
       "deadline": "2026-11-15",
-      "result_note": "当選発表は賞品の発送をもって代え（当選連絡ありの企画を除く）",
+      "result_note": "当選発表は賞品の発送をもって代え（当選連絡ありの企画を除く）／発送時期の記載なし",
       "status": "当落待ち",
       "url": "https://www.zennoh.or.jp/am/present/"
     },
@@ -207,9 +222,10 @@
       "prize": "シソラ トライアルセット（3,000名・第2弾）",
       "category": "美容・日用品",
       "deadline": "2026-11-15",
-      "result_note": "当選発表は賞品の発送をもって代え（当選連絡ありの企画を除く）",
+      "result_note": "当選発表は賞品の発送をもって代え（当選連絡ありの企画を除く）／第2弾は2026年12月上旬から順次発送",
       "status": "当落待ち",
-      "url": "https://binkanhada.yuskin.co.jp/"
+      "url": "https://binkanhada.yuskin.co.jp/",
+      "ship_label": "2026年12月上旬"
     },
     {
       "id": "2026-11-15-04",
@@ -218,9 +234,12 @@
       "prize": "冷凍食品詰め合わせ3袋セット（30名・11月度）",
       "category": "食品・お酒",
       "deadline": "2026-11-30 23:59",
-      "result_note": "当選発表は賞品の発送をもって代え（当選連絡ありの企画を除く）",
+      "result_note": "当選発表は賞品の発送をもって代え（当選連絡ありの企画を除く）／11月度キャンペーンの当選通知は2026年12月中旬予定",
       "status": "当落待ち",
-      "url": "https://www.nichireifoods.co.jp/campaign/form/monthly/"
+      "url": "https://www.nichireifoods.co.jp/campaign/form/monthly/",
+      "result_date": "2026-12-15",
+      "result_label": "当選通知メール",
+      "result_approx": true
     },
     {
       "id": "2026-11-15-05",
@@ -229,7 +248,7 @@
       "prize": "2027年 卓上カレンダー（2,000名）",
       "category": "ギフト券・その他",
       "deadline": "2026-11-15",
-      "result_note": "当選発表は賞品の発送をもって代え（当選連絡ありの企画を除く）",
+      "result_note": "当選発表は賞品の発送をもって代え（当選連絡ありの企画を除く）／申込ページ終了のため発送時期を確認できず",
       "status": "当落待ち",
       "url": "https://seminar2.monex.co.jp/public/application/add/63639"
     },
@@ -240,7 +259,7 @@
       "prize": "お菓子詰め合わせ 3,300円分（3,300名）",
       "category": "食品・お酒",
       "deadline": "2027-01-15",
-      "result_note": "当選発表は賞品の発送をもって代え（当選連絡ありの企画を除く）",
+      "result_note": "当選発表は賞品の発送をもって代え（当選連絡ありの企画を除く）／発送時期の記載なし",
       "status": "当落待ち",
       "url": "https://www.okashi-navi.com/quiz2026/"
     },
@@ -251,9 +270,10 @@
       "prize": "JCBギフトカード5万円（5名）／QUOカード1,000円（100名）",
       "category": "ギフト券・その他",
       "deadline": "2026-12-31",
-      "result_note": "当選発表は賞品の発送をもって代え（当選連絡ありの企画を除く）",
+      "result_note": "当選発表は賞品の発送をもって代え（当選連絡ありの企画を除く）／賞品の発送は2027年2月下旬頃予定",
       "status": "当落待ち",
-      "url": "https://www.baj.or.jp/public_relations/battery-quiz/index.html"
+      "url": "https://www.baj.or.jp/public_relations/battery-quiz/index.html",
+      "ship_label": "2027年2月下旬頃"
     },
     {
       "id": "2026-11-15-08",
@@ -262,9 +282,13 @@
       "prize": "近畿日本ツーリスト旅行券10万円（28名）／ビスケットセット（2,280名）",
       "category": "旅行・宿泊",
       "deadline": "2027-03-08 12:00",
-      "result_note": "当選発表は賞品の発送をもって代え（当選連絡ありの企画を除く）",
+      "result_note": "当選発表は賞品の発送をもって代え（当選連絡ありの企画を除く）／A賞（旅行券）は3月中旬頃に直接連絡、B賞（ビスケット）は4月中旬頃に発送",
       "status": "当落待ち",
-      "url": "https://biscuit.or.jp/campaign.html"
+      "url": "https://biscuit.or.jp/campaign.html",
+      "ship_label": "2027年4月中旬頃",
+      "result_date": "2027-03-15",
+      "result_label": "A賞当選連絡",
+      "result_approx": true
     },
     {
       "id": "2026-11-15-09",
@@ -273,7 +297,7 @@
       "prize": "最新オーブンレンジ（5名）",
       "category": "家電・生活",
       "deadline": "2026-11-30 23:59",
-      "result_note": "当選発表は賞品の発送をもって代え（当選連絡ありの企画を除く）",
+      "result_note": "当選発表は賞品の発送をもって代え（当選連絡ありの企画を除く）／発送時期の記載なし",
       "status": "当落待ち",
       "url": "https://ovenrangenohi-cp.jp/"
     },
@@ -284,7 +308,7 @@
       "prize": "新潟県産野菜セット／阿賀北ポーク（各5名）",
       "category": "食品・お酒",
       "deadline": "2026-11-15",
-      "result_note": "当選発表は賞品の発送をもって代え（当選連絡ありの企画を除く）",
+      "result_note": "当選発表は賞品の発送をもって代え（当選連絡ありの企画を除く）／発送時期の記載なし",
       "status": "当落待ち",
       "url": "https://www.zennoh.or.jp/nt/news/2026/111007.html"
     },
@@ -295,7 +319,7 @@
       "prize": "ホテルオークラ岡崎別邸・長楽館 ペア宿泊券（4組8名）",
       "category": "旅行・宿泊",
       "deadline": "2026-11-30 17:00",
-      "result_note": "当選発表は賞品の発送をもって代え（当選連絡ありの企画を除く）",
+      "result_note": "当選発表は賞品の発送をもって代え（当選連絡ありの企画を除く）／応募ページで発送時期を確認できず",
       "status": "当落待ち",
       "url": "https://promise.kyoto.travel/ja"
     },
@@ -306,7 +330,7 @@
       "prize": "優れだし五種のだし（10名）",
       "category": "食品・お酒",
       "deadline": "2026-11-30",
-      "result_note": "当選発表は賞品の発送をもって代え（当選連絡ありの企画を除く）",
+      "result_note": "当選発表は賞品の発送をもって代え（当選連絡ありの企画を除く）／発送時期の記載なし",
       "status": "当落待ち",
       "url": "https://www.shimaya.co.jp/mail/present.html"
     },
@@ -317,9 +341,10 @@
       "prize": "ピルクル エイジングライフ-トリプル- 8本（1,000名）",
       "category": "食品・お酒",
       "deadline": "2026-12-09 17:00",
-      "result_note": "当選発表は賞品の発送をもって代え（当選連絡ありの企画を除く）",
+      "result_note": "当選発表は賞品の発送をもって代え（当選連絡ありの企画を除く）／賞品の発送は2027年1月予定",
       "status": "当落待ち",
-      "url": "https://www.pilkul.jp/aginglife/campaign/"
+      "url": "https://www.pilkul.jp/aginglife/campaign/",
+      "ship_label": "2027年1月"
     },
     {
       "id": "2026-11-15-14",
@@ -340,7 +365,7 @@
       "prize": "冷凍食品詰め合わせ（Webアンケート・26問）",
       "category": "食品・お酒",
       "deadline": "2026-11-24 17:59",
-      "result_note": "当選者の発表は賞品の発送をもって代えさせていただきます",
+      "result_note": "当選者の発表は賞品の発送をもって代えさせていただきます／発送時期の記載なし",
       "status": "当落待ち",
       "url": "https://www.nichireifoods.co.jp/campaign/"
     },
@@ -351,7 +376,7 @@
       "prize": "全国イオンシネマ特別試写会 招待（12/3 18:30・ペア／イオンシネマシアタス調布）",
       "category": "テーマパーク・鑑賞",
       "deadline": "2026-11-23 23:59",
-      "result_note": "当選者にのみメールで連絡（落選通知なし）",
+      "result_note": "当選者にのみメールで連絡（落選通知なし）／発送時期の記載なし",
       "status": "当落待ち",
       "url": "https://gaga.ne.jp/jinsei_conte/news/"
     },
@@ -386,7 +411,7 @@
       "prize": "特別試写会 招待（12/9 18:30・神楽座／5組10名）",
       "category": "テーマパーク・鑑賞",
       "deadline": "2026-11-29",
-      "result_note": "当選者のみメールで連絡（落選通知なし）",
+      "result_note": "当選者のみメールで連絡（落選通知なし）／発送時期の記載なし",
       "status": "当落待ち",
       "url": "https://www.moviecollection.jp/present/313182/"
     },
@@ -397,7 +422,7 @@
       "prize": "特別試写会 招待（12/9 18:30・駐日韓国文化院／10組20名）",
       "category": "テーマパーク・鑑賞",
       "deadline": "2026-11-28",
-      "result_note": "当選者のみメールで連絡（落選通知なし）",
+      "result_note": "当選者のみメールで連絡（落選通知なし）／発送時期の記載なし",
       "status": "当落待ち",
       "url": "https://www.moviecollection.jp/present/312859/"
     },
@@ -432,9 +457,10 @@
       "prize": "プチッと鍋 デカポクッション（300名）",
       "category": "その他",
       "deadline": "2027-01-08",
-      "result_note": "当選者の発表は賞品の発送をもって代えさせていただきます",
+      "result_note": "当選者の発表は賞品の発送をもって代えさせていただきます／当選者には2027年2月頃の賞品発送をもって当選発表",
       "status": "当落待ち",
-      "url": "https://www.ebarafoods.com/campaign/dekapocushioncp202611/"
+      "url": "https://www.ebarafoods.com/campaign/dekapocushioncp202611/",
+      "ship_label": "2027年2月頃"
     },
     {
       "id": "2026-11-17-06",
@@ -443,9 +469,10 @@
       "prize": "ダンディー オリジナルQUOカード1,000円分（500名）",
       "category": "ギフト券・その他",
       "deadline": "2026-12-13",
-      "result_note": "当選者の発表は賞品の発送をもって代えさせていただきます",
+      "result_note": "当選者の発表は賞品の発送をもって代えさせていただきます／賞品の発送は2027年1月予定",
       "status": "当落待ち",
-      "url": "https://www.bakizaku-dandy.jp/"
+      "url": "https://www.bakizaku-dandy.jp/",
+      "ship_label": "2027年1月"
     },
     {
       "id": "2026-11-17-07",
@@ -454,7 +481,7 @@
       "prize": "A賞 クラウンメロン2玉／B賞 宮崎牛バラカルビ400g／C賞 富山米食べ比べ（各100名）",
       "category": "食品・お酒",
       "deadline": "2026-12-31",
-      "result_note": "当選者の発表は賞品の発送をもって代えさせていただきます",
+      "result_note": "当選者の発表は賞品の発送をもって代えさせていただきます／発送時期の記載なし",
       "status": "当落待ち",
       "url": "https://social.ja-kyosai.or.jp/qa-cp/"
     },
@@ -465,7 +492,7 @@
       "prize": "年越しそば（200名）",
       "category": "食品・お酒",
       "deadline": "2026-11-30",
-      "result_note": "当選者の発表は賞品の発送をもって代えさせていただきます",
+      "result_note": "当選者の発表は賞品の発送をもって代えさせていただきます／発送時期の記載なし",
       "status": "当落待ち",
       "url": "https://cp.kanmen.com/app-form-2612/"
     },
@@ -476,7 +503,7 @@
       "prize": "ボルゴーニョ「ノー・ネーム 2022」ワイン（2名）",
       "category": "食品・お酒",
       "deadline": "2026-11-29",
-      "result_note": "当選者の発表は発送をもって代えさせていただきます",
+      "result_note": "当選者の発表は発送をもって代えさせていただきます／応募記事ページ終了のため発送時期を確認できず",
       "status": "当落待ち",
       "url": "https://crea.bunshun.jp/articles/-/60579"
     },
@@ -511,7 +538,7 @@
       "prize": "2027年カレンダー（谷川夏樹さんコラボ・A2判／100名）",
       "category": "生活雑貨",
       "deadline": "2026-11-23",
-      "result_note": "当選は商品の発送をもって発表",
+      "result_note": "当選は商品の発送をもって発表／発送時期の記載なし",
       "status": "当落待ち",
       "url": "https://www.imotoline.co.jp/news/202611131117700/"
     },
@@ -522,7 +549,7 @@
       "prize": "2027年オリジナルカレンダー「住友林業の森」（400名）",
       "category": "生活雑貨",
       "deadline": "2026-11-21",
-      "result_note": "抽選の上、発送をもって発表（11/21必着）",
+      "result_note": "抽選の上、発送をもって発表（11/21必着）／発送時期の記載なし",
       "status": "当落待ち",
       "url": "https://sfc.jp/information/news/2026/2026-11-09.html"
     },
@@ -533,7 +560,7 @@
       "prize": "たまご券700円分（各回150名）",
       "category": "食品・お酒",
       "deadline": "2026-11-30",
-      "result_note": "当選者の発表は賞品の発送をもって代えさせていただきます",
+      "result_note": "当選者の発表は賞品の発送をもって代えさせていただきます／発送時期の記載なし",
       "status": "当落待ち",
       "url": "https://jpa-keiran-campaig.jp/"
     },
@@ -544,9 +571,10 @@
       "prize": "生ごみ処理機「ボカシコンポスト」（5名）／Wチャンス 山崎製パンお菓子詰め合わせほか（120名）",
       "category": "家電・生活",
       "deadline": "2026-12-14",
-      "result_note": "抽選の上、賞品の発送をもって発表",
+      "result_note": "抽選の上、賞品の発送をもって発表／賞品の発送は2026年12月下旬予定",
       "status": "当落待ち",
-      "url": "https://www.resource-saving.jp/challenge-2026campaign/"
+      "url": "https://www.resource-saving.jp/challenge-2026campaign/",
+      "ship_label": "2026年12月下旬"
     },
     {
       "id": "2026-11-18-08",
@@ -555,7 +583,7 @@
       "prize": "あいち米「あいちのこころ」5kg（50名）",
       "category": "食品・お酒",
       "deadline": "2026-12-31",
-      "result_note": "抽選の上、賞品の発送をもって発表",
+      "result_note": "抽選の上、賞品の発送をもって発表／発送時期の記載なし",
       "status": "当落待ち",
       "url": "https://business.form-mailer.jp/lp/5b680486361783"
     },
@@ -566,7 +594,7 @@
       "prize": "コールマン ヒーリングチェアNX HB（2名）／JBL Go 4（3名）／首都高オリジナルタンブラー（20名）",
       "category": "家電・生活",
       "deadline": "2026-11-30",
-      "result_note": "当選者の発表は賞品の発送をもって代えさせていただきます",
+      "result_note": "当選者の発表は賞品の発送をもって代えさせていただきます／発送時期の記載なし",
       "status": "当落待ち",
       "url": "https://www.shutoko.jp/ss/shutokodeikou/special/rurubu/r14/present/"
     },
@@ -577,7 +605,7 @@
       "prize": "2027年版クラレグループカレンダー「Beautiful World - 一瞬の煌めき、その先へ -」（500名）",
       "category": "生活雑貨",
       "deadline": "2026-11-30",
-      "result_note": "抽選の上、賞品の発送をもって発表",
+      "result_note": "抽選の上、賞品の発送をもって発表／発送時期の記載なし",
       "status": "当落待ち",
       "url": "https://www.kuraray.com/jp-ja/calendar/calendar_presentcampaign/"
     },
@@ -588,7 +616,7 @@
       "prize": "2027年霧島酒造オリジナルカレンダー（1,000名）",
       "category": "生活雑貨",
       "deadline": "2026-11-20",
-      "result_note": "抽選の上、賞品の発送をもって発表",
+      "result_note": "抽選の上、賞品の発送をもって発表／発送時期の記載なし",
       "status": "当落待ち",
       "url": "https://www.kirishima.co.jp/news/2026101901.html"
     },
@@ -599,7 +627,7 @@
       "prize": "「とろけるおいしさ チョコ＆ミルク」1ケース（10名）",
       "category": "食品・お酒",
       "deadline": "2026-11-30",
-      "result_note": "抽選の上、賞品の発送をもって発表",
+      "result_note": "抽選の上、賞品の発送をもって発表／発送時期の記載なし",
       "status": "当落待ち",
       "url": "https://www.sangaria.co.jp/present/"
     },
@@ -610,7 +638,7 @@
       "prize": "一週間分のロカボナッツ10周年 ナッツアソート（100名）",
       "category": "食品・お酒",
       "deadline": "2026-11-30",
-      "result_note": "抽選の上、賞品の発送をもって発表",
+      "result_note": "抽選の上、賞品の発送をもって発表／発送時期の記載なし（期間終了後、順次発送）",
       "status": "当落待ち",
       "url": "https://www.delta-i.co.jp/special-locabo/"
     },
@@ -621,7 +649,7 @@
       "prize": "2027年 キヤノン 世界遺産カレンダー（1,000名）",
       "category": "生活雑貨",
       "deadline": "2026-12-06",
-      "result_note": "抽選の上、賞品の発送をもって発表",
+      "result_note": "抽選の上、賞品の発送をもって発表／発送時期の記載なし",
       "status": "当落待ち",
       "url": "https://www.tbs.co.jp/heritage/info/20261108.html"
     },
@@ -632,9 +660,10 @@
       "prize": "2027年版 ダイキンAIRカレンダー（1,000名）＋応募者全員に壁紙",
       "category": "生活雑貨",
       "deadline": "2026-11-30",
-      "result_note": "抽選の上、賞品の発送をもって発表",
+      "result_note": "抽選の上、賞品の発送をもって発表／2026年12月中旬を目途に賞品を発送（応募規約）",
       "status": "当落待ち",
-      "url": "https://www.daikin.co.jp/otenki/"
+      "url": "https://www.daikin.co.jp/otenki/",
+      "ship_label": "2026年12月中旬"
     },
     {
       "id": "2026-11-19-07",
@@ -643,9 +672,10 @@
       "prize": "2027年 TOYO TIRES企業カレンダー 壁掛け（1,500名）",
       "category": "生活雑貨",
       "deadline": "2026-11-30",
-      "result_note": "抽選の上、賞品の発送をもって発表",
+      "result_note": "抽選の上、賞品の発送をもって発表／賞品の発送は2026年12月末ごろ予定",
       "status": "当落待ち",
-      "url": "https://www.toyotires.co.jp/special/calendar/"
+      "url": "https://www.toyotires.co.jp/special/calendar/",
+      "ship_label": "2026年12月末ごろ"
     },
     {
       "id": "2026-11-19-08",
@@ -654,9 +684,12 @@
       "prize": "総称山形牛ロースすき焼き用 400g（5名）",
       "category": "食品・お酒",
       "deadline": "2026-11-30",
-      "result_note": "抽選の上、賞品の発送をもって発表",
+      "result_note": "抽選の上、賞品の発送をもって発表／当選者には2026年12月にメールで賞品詳細を案内",
       "status": "当落待ち",
-      "url": "https://www.nmai.org/present.html"
+      "url": "https://www.nmai.org/present.html",
+      "result_date": "2026-12-15",
+      "result_label": "当選案内メール",
+      "result_approx": true
     },
     {
       "id": "2026-11-19-09",
@@ -665,7 +698,7 @@
       "prize": "スイートパーシモン（西条柿・干し柿）5名",
       "category": "食品・お酒",
       "deadline": "2026-11-25",
-      "result_note": "抽選の上、賞品の発送をもって発表",
+      "result_note": "抽選の上、賞品の発送をもって発表／発送時期の記載なし",
       "status": "当落待ち",
       "url": "https://ja-shimane.jp/archives/6873/"
     },
@@ -676,7 +709,7 @@
       "prize": "トリニティーライン Hazumie エッセンスジェルT 60g 3本セット（387名）",
       "category": "美容・日用品",
       "deadline": "2026-12-09",
-      "result_note": "抽選の上、賞品の発送をもって発表",
+      "result_note": "抽選の上、賞品の発送をもって発表／応募ページを確認できず（発送時期不明）",
       "status": "当落待ち",
       "url": "https://form.run/@3ch-202610-hazumie"
     },
@@ -687,7 +720,7 @@
       "prize": "スーパー ラ・フランス 3kg（15名）",
       "category": "食品・お酒",
       "deadline": "2026-11-20",
-      "result_note": "抽選の上、賞品の発送をもって発表",
+      "result_note": "抽選の上、賞品の発送をもって発表／発送時期の記載なし",
       "status": "当落待ち",
       "url": "https://apron-web.jp/entry/present/27061/"
     },
@@ -698,7 +731,7 @@
       "prize": "広報誌「電気と保安」プレゼントクイズ giftee Box 1,000円分（50名）",
       "category": "ギフト券・その他",
       "deadline": "2027-01-15",
-      "result_note": "抽選の上、賞品の発送をもって発表",
+      "result_note": "抽選の上、賞品の発送をもって発表／正解発表は2027年3・4月号（賞品の発送時期の記載なし）",
       "status": "当落待ち",
       "url": "https://www.kdh.or.jp/safe/es.html"
     },
@@ -735,7 +768,7 @@
       "prize": "WELEDA ハンドクリームギフト TAKE ME（2,200円相当）",
       "category": "美容・日用品",
       "deadline": "2026-12-20 23:59",
-      "result_note": "賞品の発送をもって発表",
+      "result_note": "賞品の発送をもって発表／発送時期の記載なし",
       "slots": "3名",
       "status": "当落待ち",
       "url": "https://crea.bunshun.jp/articles/-/60813"
@@ -761,7 +794,7 @@
       "prize": "肌トラブルケア サンプルセット（先行美容液・美容液・クリーム）",
       "category": "美容・日用品",
       "deadline": "2026-11-30 23:59",
-      "result_note": "賞品の発送をもって発表",
+      "result_note": "賞品の発送をもって発表／発送時期の記載なし",
       "slots": "5,000名",
       "status": "当落待ち",
       "url": "https://www.arouge.com/sdocs/campaign/input/22"
@@ -788,7 +821,7 @@
       "prize": "「お城EXPO 2026」一般入城券 ペア（12/19-20 パシフィコ横浜）",
       "category": "テーマパーク・鑑賞",
       "deadline": "2026-11-30",
-      "result_note": "当選者への発送をもって発表",
+      "result_note": "当選者への発送をもって発表／発送時期の記載なし",
       "slots": "50組100名",
       "status": "当落待ち",
       "url": "https://www.asahi.com/relife/article/16995193"
@@ -800,7 +833,7 @@
       "prize": "JA特産品 5,000円相当（第1期100名）／Wチャンス ニッポンエールご当地グミ10袋（150名）",
       "category": "食品・お酒",
       "deadline": "2026-11-30",
-      "result_note": "当選通知メールをもって発表",
+      "result_note": "当選通知メールをもって発表／発送時期の記載なし",
       "status": "当落待ち",
       "url": "https://contents.ja-kyosai.or.jp/qa-cp.tokusan-gift/tajima/"
     },
@@ -811,7 +844,7 @@
       "prize": "『コロニー／群体』SCREENX特別試写会 ご招待（12/15夕方・川崎ほか5館／500組1,000名）",
       "category": "テーマパーク・鑑賞",
       "deadline": "2026-12-03 23:59",
-      "result_note": "抽選・当選メールのみ（落選通知なし）",
+      "result_note": "抽選・当選メールのみ（落選通知なし）／発送時期の記載なし",
       "slots": "500組1,000名",
       "status": "当落待ち",
       "url": "https://109cinemas.net/events/colony/"
@@ -862,10 +895,12 @@
       "prize": "りんご「サンふじ」5kg（5名）",
       "category": "食品・お酒",
       "deadline": "2026-11-24",
-      "result_note": "当選者の発表は賞品の発送をもって代えさせていただきます",
+      "result_note": "次号記事で当選者5名を公開（栃木・大阪・神奈川・石川・神奈川のイニシャル掲載／東京都の当選者なし）→落選",
       "slots": "5名",
-      "status": "当落待ち",
-      "url": "https://oishii.iijan.or.jp/present"
+      "status": "落選",
+      "url": "https://oishii.iijan.or.jp/present",
+      "result_date": "2026-11-28",
+      "result_label": "当選者発表"
     },
     {
       "id": "2026-11-22-02",
@@ -874,7 +909,7 @@
       "prize": "40gポリッピーチョコ（20名）",
       "category": "食品・お酒",
       "deadline": "2026-11-25",
-      "result_note": "当選者の発表は賞品の発送をもって代えさせていただきます",
+      "result_note": "当選者の発表は賞品の発送をもって代えさせていただきます／発送時期の記載なし",
       "slots": "20名",
       "status": "当落待ち",
       "url": "https://denroku.co.jp/present_info/"
@@ -886,7 +921,7 @@
       "prize": "「豆太鼓」（ピーナツ・黒豆）20枚詰め合わせ 3,800円相当（5名）",
       "category": "食品・お酒",
       "deadline": "2026-11-23 23:59",
-      "result_note": "当選者へのメールまたは商品の発送をもって発表",
+      "result_note": "当選者へのメールまたは商品の発送をもって発表／発送時期の記載なし",
       "slots": "5名",
       "status": "当落待ち",
       "url": "https://www.nara-np.co.jp/present/present423.html"
@@ -898,7 +933,7 @@
       "prize": "ホテル1899東京 朝食付きペア宿泊券 スーペリアダブルB -ENGAWA-（1組2名）",
       "category": "旅行・宿泊",
       "deadline": "2026-11-27 10:00",
-      "result_note": "当選通知メールをもって発表",
+      "result_note": "当選通知メールをもって発表／発送時期の記載なし",
       "slots": "1組2名",
       "status": "当落待ち",
       "url": "https://1899.jp/1899park/"
@@ -937,7 +972,7 @@
       "prize": "図書カードNEXT 2,000円分",
       "category": "ギフト券・その他",
       "deadline": "2026-12-09 23:59",
-      "result_note": "当選者へのメール連絡（2027年1月下旬ごろ案内）",
+      "result_note": "当選者へのメール連絡（2027年1月下旬ごろ案内）／応募ページ終了のため発送時期を確認できず",
       "slots": "20名",
       "status": "当落待ち",
       "url": "https://form.gentosha.co.jp/plus13th"
@@ -962,7 +997,7 @@
       "prize": "新潟県産ル レクチエ（西洋なし）2kg",
       "category": "食品・お酒",
       "deadline": "2026-12-06",
-      "result_note": "発送をもって発表",
+      "result_note": "発送をもって発表／発送時期の記載なし",
       "slots": "5名",
       "status": "当落待ち",
       "url": "https://form.ja-group.or.jp/ja0237/rurekuche2026"
@@ -974,7 +1009,7 @@
       "prize": "モントワールのお菓子12品詰合せ（ひとくち綱揚あられ・3種のサクポイMIX・おつまみ横丁7品・ASHITAMO大袋3品）",
       "category": "食品・お酒",
       "deadline": "2026-12-06 23:59",
-      "result_note": "発送をもって発表",
+      "result_note": "発送をもって発表／発送時期の記載なし",
       "slots": "20名",
       "status": "当落待ち",
       "url": "https://okashi-to-watashi.jp/post/2766"
@@ -986,7 +1021,7 @@
       "prize": "福井県産米4種 5kg（品種はランダム発送）",
       "category": "食品・お酒",
       "deadline": "2026-12-10",
-      "result_note": "発送をもって発表（当選者にメール連絡）",
+      "result_note": "発送をもって発表（当選者にメール連絡）／発送時期の記載なし",
       "slots": "40名（4品種×各10名）",
       "status": "当落待ち",
       "url": "https://fukuimai2026.jp/entry"
@@ -998,7 +1033,7 @@
       "prize": "第71回有馬記念ファン投票：A賞 選べる豪華賞品セット100万円相当（1名）／ターフィー賞 干支ぬいぐるみ（1,000名）／PayPay500円分（6,319名）",
       "category": "ギフト券・その他",
       "deadline": "2026-12-06 23:59",
-      "result_note": "A賞は電話連絡、その他は賞品の発送をもって発表",
+      "result_note": "A賞は電話連絡、その他は賞品の発送をもって発表／ページを確認できず（発送時期不明）",
       "slots": "7,600名（計）",
       "status": "当落待ち",
       "url": "https://arimafan-vote.com/pc/Index.aspx"
@@ -1023,7 +1058,7 @@
       "prize": "みずほ育ちのシクラメン 6号鉢1鉢（東京・瑞穂町 栗原園芸）",
       "category": "生活雑貨",
       "deadline": "2026-12-18",
-      "result_note": "当選メール→1週間以内に必要事項を返送",
+      "result_note": "当選メール→1週間以内に必要事項を返送／発送時期の記載なし",
       "slots": "10名",
       "status": "当落待ち",
       "url": "https://tokyogrown.jp/node/1914591"
@@ -1048,7 +1083,7 @@
       "prize": "冷凍 蔵焼き芋 紅天使 1kg（500g×2袋）",
       "category": "食品・お酒",
       "deadline": "2026-12-06",
-      "result_note": "当選メール（@nissenmedix.co.jp）→必要事項を返送のうえ発送",
+      "result_note": "当選メール（@nissenmedix.co.jp）→必要事項を返送のうえ発送／発送時期の記載なし",
       "slots": "3名",
       "status": "当落待ち",
       "url": "https://www.ibaraki-shokusai.net/present"
@@ -1060,10 +1095,13 @@
       "prize": "博多和牛のステーキ",
       "category": "食品・お酒",
       "deadline": "2026-12-31",
-      "result_note": "当選者にEメールで連絡（2027年1月下旬以降を予定）",
+      "result_note": "当選者にEメールで連絡（2027年1月下旬以降を予定）／当選連絡は2027年1月下旬以降を予定",
       "slots": "20名",
       "status": "当落待ち",
-      "url": "https://hakatawagyudaro.net/"
+      "url": "https://hakatawagyudaro.net/",
+      "result_date": "2027-01-25",
+      "result_label": "当選連絡",
+      "result_approx": true
     },
     {
       "id": "2026-11-26-03",
@@ -1072,7 +1110,7 @@
       "prize": "キウイフルーツ「ヘイワード」",
       "category": "食品・お酒",
       "deadline": "2026-11-30",
-      "result_note": "当選者発表はJA伊万里ホームページのプレゼントコーナーにて",
+      "result_note": "当選者発表はJA伊万里ホームページのプレゼントコーナーにて／発送時期の記載なし",
       "slots": "3名",
       "status": "当落待ち",
       "url": "https://jaimari.saga-ja.jp/present/"
@@ -1084,7 +1122,7 @@
       "prize": "国立劇場 令和8年12月文楽公演 第三部「曽根崎心中」ペアご招待券（12月18日19時開演・東京芸術劇場を希望）",
       "category": "テーマパーク・鑑賞",
       "deadline": "2026-11-30",
-      "result_note": "当選者の発表は招待状の発送をもって代えさせていただきます",
+      "result_note": "当選者の発表は招待状の発送をもって代えさせていただきます／発送時期の記載なし（招待状の発送をもって発表）",
       "slots": "2組4名",
       "status": "当落待ち",
       "url": "https://www.fm843.co.jp/2026/11/10/bunraku/"
@@ -1096,7 +1134,7 @@
       "prize": "アニマルラベルBOX（イタリアワインセット・21,500円）",
       "category": "食品・お酒",
       "deadline": "2026-12-27 23:59",
-      "result_note": "当選者の発表は発送をもって代えさせていただきます",
+      "result_note": "当選者の発表は発送をもって代えさせていただきます／発送時期の記載なし",
       "slots": "1名",
       "status": "当落待ち",
       "url": "https://crea.bunshun.jp/articles/-/60822"
@@ -1121,7 +1159,7 @@
       "prize": "キユーピー 深煎りごまドレッシング にんにく味噌味 3本",
       "category": "食品・お酒",
       "deadline": "2026-11-30 23:59",
-      "result_note": "当選者の発表は賞品の発送をもって代えさせていただきます",
+      "result_note": "当選者の発表は賞品の発送をもって代えさせていただきます／発送時期の記載なし",
       "slots": "12名",
       "status": "当落待ち",
       "url": "https://www.bs-asahi.co.jp/fresh-faces/present/20261101/"
@@ -1133,7 +1171,7 @@
       "prize": "マムート エクスカーション ミッドレイヤー ジャケット（Mサイズ）",
       "category": "生活雑貨",
       "deadline": "2026-11-30 23:59",
-      "result_note": "当選者の発表は賞品の発送をもって代えさせていただきます",
+      "result_note": "当選者の発表は賞品の発送をもって代えさせていただきます／発送時期の記載なし",
       "slots": "5名",
       "status": "当落待ち",
       "url": "https://www.bs-asahi.co.jp/sokoyama/present/20261101/"
@@ -1145,7 +1183,7 @@
       "prize": "お米加工品詰め合わせセット（米粉1kg・凍り餅・米粉うどん・らーめん・パスタ・ご飯）",
       "category": "食品・お酒",
       "deadline": "2026-12-08",
-      "result_note": "当Webマガジン次号の記事内で都道府県・市町村名とイニシャルを公開",
+      "result_note": "当Webマガジン次号の記事内で都道府県・市町村名とイニシャルを公開／当選者は次号記事で都道府県・市町村名とイニシャルを公開（発送時期の記載なし）",
       "slots": "5名",
       "status": "当落待ち",
       "url": "https://oishii.iijan.or.jp/present"
@@ -1157,7 +1195,7 @@
       "prize": "佐渡海洋深層水 24本入り",
       "category": "食品・お酒",
       "deadline": "2026-12-03 12:00",
-      "result_note": "当選者の発表は賞品の発送をもって代えさせていただきます",
+      "result_note": "当選者の発表は賞品の発送をもって代えさせていただきます／発送時期の記載なし",
       "slots": "2名",
       "status": "当落待ち",
       "url": "https://www.nsttv.com/present/golviva202611.html"
@@ -1169,7 +1207,7 @@
       "prize": "大野町特産の富有柿",
       "category": "食品・お酒",
       "deadline": "2026-11-28",
-      "result_note": "当選者の発表は賞品の発送をもって代えさせていただきます",
+      "result_note": "当選者の発表は賞品の発送をもって代えさせていただきます／ページ終了のため発送時期を確認できず",
       "slots": "3名",
       "status": "当落待ち",
       "url": "https://www.fukui-tv.co.jp/?post_type=present&p=189161"
@@ -1181,7 +1219,7 @@
       "prize": "特製QUOカード 500円分",
       "category": "ギフト券・その他",
       "deadline": "2026-11-30",
-      "result_note": "当選者の発表は賞品の発送をもって代えさせていただきます",
+      "result_note": "当選者の発表は賞品の発送をもって代えさせていただきます／発送時期の記載なし",
       "slots": "10名",
       "status": "当落待ち",
       "url": "https://www.fukui-tv.co.jp/?post_type=present&p=203628"
@@ -1206,7 +1244,7 @@
       "prize": "A賞 あおもり和牛 極上すき焼き用牛肉／B賞 大間産天然本マグロ詰合せ／C賞 青天の霹靂5kgセット／D賞 青森県産品詰合せ",
       "category": "食品・お酒",
       "deadline": "2026-11-30",
-      "result_note": "当選者の発表は賞品の発送をもって代えさせていただきます（計20名・受付完了メールなし）",
+      "result_note": "当選者の発表は賞品の発送をもって代えさせていただきます（計20名・受付完了メールなし）／発送時期の記載なし",
       "slots": "20名",
       "status": "当落待ち",
       "url": "https://www.pref.aomori.lg.jp/soshiki/kanko/hanbai/kensanhin_logo.html"
@@ -1218,7 +1256,7 @@
       "prize": "東京産イチゴ",
       "category": "食品・お酒",
       "deadline": "2027-01-31",
-      "result_note": "当選メール→必要事項を返送（1週間以内）→提供元から発送",
+      "result_note": "当選メール→必要事項を返送（1週間以内）→提供元から発送／発送時期の記載なし",
       "slots": "10名",
       "status": "当落待ち",
       "url": "https://mailmagazine.agripark.tokyo/present/2026/028/"
@@ -1230,7 +1268,7 @@
       "prize": "もちもち皮の にんにく丸餃子（20個）×4袋",
       "category": "食品・お酒",
       "deadline": "2026-11-30",
-      "result_note": "当選者にメール連絡。当選後は商品レビューの投稿が条件",
+      "result_note": "当選者にメール連絡。当選後は商品レビューの投稿が条件／発送時期の記載なし",
       "slots": "5名",
       "status": "当落待ち",
       "url": "https://www.nipponham-furusato.jp/cp/202611_001"
@@ -1242,7 +1280,7 @@
       "prize": "映画『VIVANT』オリジナルグッズセット",
       "category": "テーマパーク・鑑賞",
       "deadline": "2026-12-03 23:59",
-      "result_note": "当選者の発表は賞品の発送をもって代えさせていただきます",
+      "result_note": "当選者の発表は賞品の発送をもって代えさせていただきます／発送時期の記載なし",
       "slots": "5名",
       "status": "当落待ち",
       "url": "https://www.kutv.co.jp/present/present-2816899/"
@@ -1254,7 +1292,7 @@
       "prize": "美粕祇万アジ4,500円分 ほか須崎の特産品",
       "category": "食品・お酒",
       "deadline": "2026-12-04",
-      "result_note": "当選者の発表は賞品の発送をもって代えさせていただきます",
+      "result_note": "当選者の発表は賞品の発送をもって代えさせていただきます／発送時期の記載なし",
       "slots": "40名",
       "status": "当落待ち",
       "url": "https://www.kutv.co.jp/present/"
@@ -1266,7 +1304,7 @@
       "prize": "AGF「クノール」プレミアムスープギフト",
       "category": "食品・お酒",
       "deadline": "2026-11-30",
-      "result_note": "当選者の発表は賞品の発送をもって代えさせていただきます",
+      "result_note": "当選者の発表は賞品の発送をもって代えさせていただきます／発送時期の記載なし",
       "slots": "5名",
       "status": "当落待ち",
       "url": "https://www.kutv.co.jp/present/"
@@ -1278,7 +1316,7 @@
       "prize": "「ブレンディ」スティックウィンターカフェオレコレクション",
       "category": "食品・お酒",
       "deadline": "2026-11-30",
-      "result_note": "当選者の発表は賞品の発送をもって代えさせていただきます",
+      "result_note": "当選者の発表は賞品の発送をもって代えさせていただきます／発送時期の記載なし",
       "slots": "5名",
       "status": "当落待ち",
       "url": "https://www.kutv.co.jp/present/"
@@ -1290,7 +1328,7 @@
       "prize": "キリン 一番搾り生ビールセット",
       "category": "食品・お酒",
       "deadline": "2026-11-30",
-      "result_note": "当選者の発表は賞品の発送をもって代えさせていただきます",
+      "result_note": "当選者の発表は賞品の発送をもって代えさせていただきます／発送時期の記載なし",
       "slots": "5名",
       "status": "当落待ち",
       "url": "https://www.kutv.co.jp/present/"
@@ -1302,7 +1340,7 @@
       "prize": "COSORI LITE 2L ミニノンフライヤー",
       "category": "家電・生活",
       "deadline": "2026-11-30",
-      "result_note": "当選者の発表は賞品の発送をもって代えさせていただきます",
+      "result_note": "当選者の発表は賞品の発送をもって代えさせていただきます／発送時期の記載なし",
       "slots": "1名",
       "status": "当落待ち",
       "url": "https://mitsuki.info/present.html"
@@ -1314,7 +1352,7 @@
       "prize": "加藤農園のリンゴ5kg（または栃木県産無洗米 とちぎの星5kg）",
       "category": "食品・お酒",
       "deadline": "2026-11-28",
-      "result_note": "当選者の発表は賞品の発送をもって代えさせていただきます",
+      "result_note": "当選者の発表は賞品の発送をもって代えさせていただきます／ページを確認できず（発送時期不明）",
       "slots": "リンゴ10名／無洗米5名",
       "status": "当落待ち",
       "url": "https://www.shimotsuke.co.jp/list/secure/lead?code=WD-2026-0043"
@@ -1326,7 +1364,7 @@
       "prize": "サントリー ザ・プレミアム・モルツ ファミリーセット",
       "category": "食品・お酒",
       "deadline": "2026-11-30",
-      "result_note": "当選者の発表は賞品の発送をもって代えさせていただきます",
+      "result_note": "当選者の発表は賞品の発送をもって代えさせていただきます／発送時期の記載なし",
       "slots": "5名",
       "status": "当落待ち",
       "url": "https://www.kutv.co.jp/present/"
@@ -1338,7 +1376,7 @@
       "prize": "カレーショップ エスのレトルトスープカレー",
       "category": "食品・お酒",
       "deadline": "2026-12-05",
-      "result_note": "当選者の発表は賞品の発送をもって代えさせていただきます",
+      "result_note": "当選者の発表は賞品の発送をもって代えさせていただきます／発送時期の記載なし",
       "slots": "3名",
       "status": "当落待ち",
       "url": "https://www.fukui-tv.co.jp/?post_type=present&p=187854"
@@ -1350,7 +1388,7 @@
       "prize": "テレビ高知 記者手帳（オリジナルメモ帳）",
       "category": "美容・日用品",
       "deadline": "2026-12-03",
-      "result_note": "当選者の発表は賞品の発送をもって代えさせていただきます",
+      "result_note": "当選者の発表は賞品の発送をもって代えさせていただきます／発送時期の記載なし",
       "slots": "3名",
       "status": "当落待ち",
       "url": "https://www.kutv.co.jp/present/present-2822739/"
@@ -1362,7 +1400,7 @@
       "prize": "クイックル ちょいがけモップ＋エッセンシャル シャンプー＆コンディショナー ミニセット 90ml",
       "category": "美容・日用品",
       "deadline": "2026-11-30",
-      "result_note": "賞品の発送をもって発表",
+      "result_note": "賞品の発送をもって発表／発送時期の記載なし",
       "slots": "30名",
       "status": "当落待ち",
       "url": "https://form2.kao-kirei.com/jp/pub/kao-open/crp261013a"
@@ -1374,7 +1412,7 @@
       "prize": "ちいかわ ダイカットタオルハンカチ",
       "category": "テーマパーク・鑑賞",
       "deadline": "2026-12-30",
-      "result_note": "当選者の発表は賞品の発送をもって代えさせていただきます",
+      "result_note": "当選者の発表は賞品の発送をもって代えさせていただきます／発送時期の記載なし",
       "slots": "3名",
       "status": "当落待ち",
       "url": "https://www.fukui-tv.co.jp/?post_type=present&p=203903"
@@ -1386,7 +1424,7 @@
       "prize": "12/25 幕張メッセ・イベントホール 観覧招待（招待券1枚で2名まで有効）",
       "category": "テーマパーク・鑑賞",
       "deadline": "2026-12-06",
-      "result_note": "当選連絡は招待券の発送をもって（落選連絡なし）",
+      "result_note": "当選連絡は招待券の発送をもって（落選連絡なし）／招待券の発送をもって当選連絡（発送時期の記載なし）",
       "slots": "抽選",
       "status": "当落待ち",
       "url": "https://www.tv-asahi.co.jp/music/superlive2026/kanran.html"
@@ -1401,7 +1439,9 @@
       "result_note": "2026-12-10 12:00 抽選結果発表（入金期間 12/10 12:00〜12/19 23:59）",
       "slots": "抽選（2枚）",
       "status": "当落待ち",
-      "url": "https://bz-vermillion.com/en-dome/"
+      "url": "https://bz-vermillion.com/en-dome/",
+      "result_date": "2026-12-10 12:00",
+      "result_label": "抽選結果発表"
     },
     {
       "id": "2026-11-29-07",
@@ -1413,7 +1453,9 @@
       "result_note": "2026-12-10 12:00 抽選結果発表（入金期間 12/10 12:00〜12/19 23:59）",
       "slots": "抽選（2枚）",
       "status": "当落待ち",
-      "url": "https://bz-vermillion.com/en-dome/"
+      "url": "https://bz-vermillion.com/en-dome/",
+      "result_date": "2026-12-10 12:00",
+      "result_label": "抽選結果発表"
     },
     {
       "id": "2026-11-29-08",
@@ -1425,7 +1467,9 @@
       "result_note": "2026-12-10 12:00 抽選結果発表（入金期間 12/10 12:00〜12/19 23:59）",
       "slots": "抽選（2枚）",
       "status": "当落待ち",
-      "url": "https://bz-vermillion.com/en-dome/"
+      "url": "https://bz-vermillion.com/en-dome/",
+      "result_date": "2026-12-10 12:00",
+      "result_label": "抽選結果発表"
     },
     {
       "id": "2026-11-29-09",
@@ -1437,7 +1481,9 @@
       "result_note": "2026-12-10 12:00 抽選結果発表（入金期間 12/10 12:00〜12/19 23:59）",
       "slots": "抽選（2枚）",
       "status": "当落待ち",
-      "url": "https://bz-vermillion.com/en-dome/"
+      "url": "https://bz-vermillion.com/en-dome/",
+      "result_date": "2026-12-10 12:00",
+      "result_label": "抽選結果発表"
     }
   ]
 }
