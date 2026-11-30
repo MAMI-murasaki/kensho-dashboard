@@ -508,6 +508,24 @@ body{
 }
 .card--ship::before{background:linear-gradient(180deg,#88c7b4,#d6ece5);}
 .card--today::before{background:linear-gradient(180deg,#e5b757,var(--purple-soft));}
+/* 落選：カード全体を薄いグレーにして「当落待ち」と一目で区別する */
+.card--lose{
+  border-color:#e4e2e8;
+  background:#f5f4f7;
+  box-shadow:none;
+}
+.card--lose::before{background:linear-gradient(180deg,#c9c5d1,#e0dde5);}
+.card--lose .prize{color:#8b8494;}
+.card--lose .organizer{color:#a19baa;}
+.card--lose .tag{background:#e9e7ee;color:#8b8494;}
+.card--lose .pill,
+.card--lose .pill.st-lose{background:#e6e4ea;color:#7f7889;}
+.card--lose .expect-row,
+.card--lose .er-text b{color:#8b8494;}
+.card--lose .meta dt,
+.card--lose .meta dd{color:#8b8494;}
+.card--lose .card-note{color:#a19baa;}
+.card--lose .card-link{color:#8b8494;}
 .card-top{
   display:flex;
   align-items:center;

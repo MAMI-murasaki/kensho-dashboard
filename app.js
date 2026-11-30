@@ -397,6 +397,7 @@
     var cls = 'card';
     if (isWon(status)) cls += ' card--win';
     if (isShipped(status)) cls += ' card--ship';
+    if (isLost(status)) cls += ' card--lose';
     if (todayHas) cls += ' card--today';
 
     var parts = [];

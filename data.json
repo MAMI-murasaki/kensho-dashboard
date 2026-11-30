@@ -1,6 +1,6 @@
 {
   "site_title": "懸賞応募ダッシュボード",
-  "updated_at": "2026-11-30 00:15",
+  "updated_at": "2026-11-30 20:25",
   "next_run": "毎日 20:00",
   "items": [
     {
@@ -1484,6 +1484,65 @@
       "url": "https://bz-vermillion.com/en-dome/",
       "result_date": "2026-12-10 12:00",
       "result_label": "抽選結果発表"
+    },
+    {
+      "id": "2026-11-30-01",
+      "date": "2026-11-30",
+      "organizer": "ブルボン presents Shining Star（FM-NIIGATA）",
+      "prize": "ブルボン「ミルネージュ」12袋セット",
+      "category": "食品・お酒",
+      "status": "当落待ち",
+      "deadline": "2026-12-10",
+      "result_note": "JFNメッセージフォームで応募。当選者の発表は賞品の発送をもって（発送時期の記載なし）",
+      "url": "https://www.fmniigata.com/program/259/present/60111"
+    },
+    {
+      "id": "2026-11-30-02",
+      "date": "2026-11-30",
+      "organizer": "平野屋質店（Kiss FM KOBE）",
+      "prize": "プラチナ製 ダイヤモンド0.20ct ネックレス",
+      "category": "生活雑貨",
+      "status": "当落待ち",
+      "deadline": "2026-12-17",
+      "result_note": "当選者の発表は賞品の発送をもって（発送時期の記載なし）",
+      "url": "https://kiss-fm.co.jp/present/apply/1878/"
+    },
+    {
+      "id": "2026-11-30-03",
+      "date": "2026-11-30",
+      "organizer": "鳥取県（県政だよりプレゼント）",
+      "prize": "梨のお茶5種類セット",
+      "category": "食品・お酒",
+      "status": "当落待ち",
+      "deadline": "2026-12-20",
+      "result_note": "クイズ正解＝(2)2030（温泉文化のユネスコ登録目標年）。当選者の発表は発送をもって（発送時期の記載なし）／送信受付シリアル1393",
+      "url": "https://www.pref.tottori.lg.jp/dayorip/"
+    },
+    {
+      "id": "2026-11-30-04",
+      "date": "2026-11-30",
+      "organizer": "FM-NIIGATA「宝石物語」",
+      "prize": "12月の誕生石 ラピスラズリのネックレス（ターコイズも各1名）",
+      "category": "生活雑貨",
+      "status": "当落待ち",
+      "deadline": "2026-12-21",
+      "result_date": "2026-12-22",
+      "result_label": "番組内で当選発表",
+      "result_note": "12/22(火)の番組で当選者発表（発送時期の記載なし）",
+      "url": "https://www.fmniigata.com/program/9/present/60141"
+    },
+    {
+      "id": "2026-11-30-05",
+      "date": "2026-11-30",
+      "organizer": "FM-NIIGATA「FINE」",
+      "prize": "12月のネックレス ラピスラズリ（またはターコイズ・ブラックスピネル）各1名",
+      "category": "生活雑貨",
+      "status": "当落待ち",
+      "deadline": "2026-12-19",
+      "result_date": "2026-12-20",
+      "result_label": "番組内で当選発表",
+      "result_note": "12/20(日)の番組で当選者発表（発送時期の記載なし）",
+      "url": "https://www.fmniigata.com/program/16/present/60147"
     }
   ]
 }
