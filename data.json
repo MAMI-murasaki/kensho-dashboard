@@ -1,6 +1,6 @@
 {
   "site_title": "懸賞応募ダッシュボード",
-  "updated_at": "2026-11-30 20:25",
+  "updated_at": "2026-12-01 20:30",
   "next_run": "毎日 20:00",
   "items": [
     {
@@ -399,10 +399,11 @@
       "prize": "劇団四季『アナと雪の女王』東京公演 S1席 ペア招待（3組6名／12/6 12:30・JR東日本四季劇場［春］）",
       "category": "テーマパーク・鑑賞",
       "deadline": "2026-11-20",
-      "result_date": "2026-11-30",
-      "result_note": "当選・落選ともにメールで連絡（11/30頃）",
-      "status": "当落待ち",
-      "url": "https://www.scn-net.jp/campaign/disneych-frozen/index.html"
+      "result_date": "2026-12-01 12:05",
+      "result_note": "12/1 12:05 SCN（present-gc@mx.scn-net.ne.jp）より落選メール受信（「今回はご希望に添いかねる結果」）。当選・落選ともにメールで連絡（11/30頃）",
+      "status": "落選",
+      "url": "https://www.scn-net.jp/campaign/disneych-frozen/index.html",
+      "result_label": "落選メール"
     },
     {
       "id": "2026-11-17-01",
@@ -1543,6 +1544,105 @@
       "result_label": "番組内で当選発表",
       "result_note": "12/20(日)の番組で当選者発表（発送時期の記載なし）",
       "url": "https://www.fmniigata.com/program/16/present/60147"
+    },
+    {
+      "id": "2026-12-01-01",
+      "date": "2026-12-01",
+      "organizer": "日本ハムマーケティング（日本ハムふるさと納税）",
+      "prize": "チーズハンバーグ デミグラスソース 20個入（95g×20個・計1.9kg）／5名",
+      "category": "食品・お酒",
+      "status": "当落待ち",
+      "deadline": "2026-12-28",
+      "result_label": "当選者へメールで連絡",
+      "result_note": "エントリー期間終了後抽選・当選者へメール連絡（レビュー投稿が条件）／発送時期の記載なし",
+      "url": "https://www.nipponham-furusato.jp/cp/202612_001"
+    },
+    {
+      "id": "2026-12-01-02",
+      "date": "2026-12-01",
+      "organizer": "日本漢字能力検定協会「今年の漢字®」",
+      "prize": "図書カード10,000円分（5名）／5,000円分（10名）／500円分（25名）／漢検オリジナルグッズ（60名）",
+      "category": "ギフト券・その他",
+      "status": "当落待ち",
+      "deadline": "2026-12-09",
+      "result_date": "2027-01-31",
+      "result_label": "2027年1月末ごろの発送",
+      "result_approx": true,
+      "result_note": "Web応募 12/9 18:00締切。当選者の発表は2027年1月末ごろの発送をもって（応募の漢字は「整」）",
+      "url": "https://www.kanken.or.jp/kotoshinokanji/"
+    },
+    {
+      "id": "2026-12-01-03",
+      "date": "2026-12-01",
+      "organizer": "でん六",
+      "prize": "56gピーナッツチョコ／20名",
+      "category": "食品・お酒",
+      "status": "当落待ち",
+      "deadline": "2026-12-20",
+      "result_label": "発送をもって発表",
+      "result_note": "12月のプレゼント（12/20受付分まで）。当選者の発表は賞品の発送をもって（発送時期の記載なし）",
+      "url": "https://denroku.co.jp/present_info/"
+    },
+    {
+      "id": "2026-12-01-04",
+      "date": "2026-12-01",
+      "organizer": "ニチレイフーズ「毎月当たる！キャンペーン」",
+      "prize": "ニチレイの冷凍食品詰め合わせ／30名",
+      "category": "食品・お酒",
+      "status": "当落待ち",
+      "deadline": "2027-01-04",
+      "result_label": "発送をもって発表",
+      "result_note": "12月度（クイズ正解「マングローブ」）。当選者の発表は賞品の発送をもって（発送時期の記載なし）",
+      "url": "https://www.nichireifoods.co.jp/campaign/form/monthly/"
+    },
+    {
+      "id": "2026-12-01-05",
+      "date": "2026-12-01",
+      "organizer": "美術展ナビ（読売新聞社）",
+      "prize": "三菱一号館美術館「フォンタネージ――イタリアの光・心の風景」招待券／2組4名",
+      "category": "テーマパーク・鑑賞",
+      "status": "当落待ち",
+      "deadline": "2026-12-02",
+      "result_label": "当選者のみ郵送で連絡",
+      "result_note": "読売ID（美術展ナビ会員）で応募。当選された方のみ郵送で連絡／発送時期の記載なし",
+      "url": "https://artexhibition.jp/topics/events/members/20261125-AEJ3048923/"
+    },
+    {
+      "id": "2026-12-01-06",
+      "date": "2026-12-01",
+      "organizer": "美術展ナビ（読売新聞社）",
+      "prize": "江戸東京博物館 リニューアル記念特別展「円山応挙 リアルの先へ 空間革命」招待券／5組10名",
+      "category": "テーマパーク・鑑賞",
+      "status": "当落待ち",
+      "deadline": "2026-12-05",
+      "result_label": "当選者のみ郵送で連絡",
+      "result_note": "読売ID（美術展ナビ会員）で応募。当選された方のみ郵送で連絡／発送時期の記載なし",
+      "url": "https://artexhibition.jp/topics/events/members/20261128-AEJ3050263/"
+    },
+    {
+      "id": "2026-12-01-07",
+      "date": "2026-12-01",
+      "organizer": "JA全農あおもり「産地直送プレゼント」",
+      "prize": "サンふじ＆王林詰合せ 5kg／5名",
+      "category": "食品・お酒",
+      "status": "当落待ち",
+      "deadline": "2026-12-15",
+      "result_label": "発送をもって発表",
+      "result_note": "12月のプレゼント（クイズ正解は②「袋をかけず太陽の光を浴びて育てられている」）。当選者の発表は賞品の発送をもって（発送時期の記載なし）",
+      "url": "https://form.ja-group.or.jp/ja0226/present202612"
+    },
+    {
+      "id": "2026-12-01-08",
+      "date": "2026-12-01",
+      "organizer": "マリンフード「毎月のプレゼント」",
+      "prize": "北海道 The プレミアムケーキ（フロマージュブリュレ）1箱／300名",
+      "category": "食品・お酒",
+      "status": "当落待ち",
+      "deadline": "2026-12-24",
+      "result_date": "2027-01-05",
+      "result_label": "抽選日",
+      "result_note": "抽選日は2027年1月5日。当選者の発表は賞品の発送をもって（主催者HPに都道府県名とイニシャル掲載）",
+      "url": "https://www.marinfood.co.jp/campaign/monthly/"
     }
   ]
 }
