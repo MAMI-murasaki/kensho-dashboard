@@ -1,6 +1,6 @@
 {
   "site_title": "懸賞応募ダッシュボード",
-  "updated_at": "2026-12-02 22:05",
+  "updated_at": "2026-12-02 21:10",
   "next_run": "毎日 20:00",
   "items": [
     {
@@ -1668,6 +1668,17 @@
       "result_label": "発送をもって発表",
       "result_note": "「知って得するフローズン・キッチン」番組連動プレゼント。当選者の発表は賞品の発送をもって（発送時期の記載なし）",
       "url": "https://www.fmniigata.com/program/1/present/60144"
+    },
+    {
+      "id": "2026-12-02-04",
+      "date": "2026-12-02",
+      "organizer": "サンテレビ『広澤克実・植手桃子のGOLFに夢中！』（HESTA大倉）",
+      "prize": "ザ グラン リゾート 1泊2食付きペア宿泊券／2名",
+      "category": "旅行・宿泊",
+      "status": "当落待ち",
+      "deadline": "2026-12-02 23:59",
+      "result_note": "本人がスマホから応募完了（12/2）。当選連絡は本人のメインメール宛。当選者の発表は賞品の発送をもって（応募ページに発送時期の記載なし）",
+      "url": "https://www.sun-tv.co.jp/present/hirosawa-golf-month_present/"
     }
   ]
 }
