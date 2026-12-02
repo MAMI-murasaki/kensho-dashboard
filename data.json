@@ -1,6 +1,6 @@
 {
   "site_title": "懸賞応募ダッシュボード",
-  "updated_at": "2026-12-01 20:30",
+  "updated_at": "2026-12-02 22:05",
   "next_run": "毎日 20:00",
   "items": [
     {
@@ -1630,6 +1630,44 @@
       "result_label": "発送をもって発表",
       "result_note": "12月のプレゼント（クイズ正解は②「袋をかけず太陽の光を浴びて育てられている」）。当選者の発表は賞品の発送をもって（発送時期の記載なし）",
       "url": "https://form.ja-group.or.jp/ja0226/present202612"
+    },
+    {
+      "id": "2026-12-02-01",
+      "date": "2026-12-02",
+      "organizer": "幻冬舎plus（幻冬舎）",
+      "prize": "図書カードNEXT 2,000円分／20名",
+      "category": "ギフト券・その他",
+      "status": "当落待ち",
+      "deadline": "2026-12-09",
+      "ship_label": "2027年1月下旬ごろ",
+      "result_date": "2027-01-31",
+      "result_label": "2027年1月下旬ごろにメールで案内",
+      "result_approx": true,
+      "result_note": "13周年記念の読者アンケートキャンペーン。当選者には2027年1月下旬ごろ、メールで図書カードNEXTの案内を送付（賞品のメール送付をもって発表）",
+      "url": "https://www.gentosha.jp/article/29919/"
+    },
+    {
+      "id": "2026-12-02-02",
+      "date": "2026-12-02",
+      "organizer": "FM-NIIGATA「Friday Cat」",
+      "prize": "ホテル飛鳥 平日限定ペア宿泊券／毎月1名",
+      "category": "旅行・宿泊",
+      "status": "当落待ち",
+      "result_label": "毎月最終金曜の番組内で当選発表",
+      "result_note": "毎月1名・常時受付。毎月最後の金曜日の番組内で当選者を発表（発送時期の記載なし）",
+      "url": "https://www.fmniigata.com/program/6/present/40937"
+    },
+    {
+      "id": "2026-12-02-03",
+      "date": "2026-12-02",
+      "organizer": "FM-NIIGATA（日本冷凍食品協会）",
+      "prize": "保冷バッグ・まな板シート・クリアファイル・レシピブック・冷凍食品Q&Aセット",
+      "category": "生活雑貨",
+      "status": "当落待ち",
+      "deadline": "2027-01-05",
+      "result_label": "発送をもって発表",
+      "result_note": "「知って得するフローズン・キッチン」番組連動プレゼント。当選者の発表は賞品の発送をもって（発送時期の記載なし）",
+      "url": "https://www.fmniigata.com/program/1/present/60144"
     }
   ]
 }
