@@ -1,6 +1,6 @@
 {
   "site_title": "懸賞応募ダッシュボード",
-  "updated_at": "2026-12-05 21:05",
+  "updated_at": "2026-12-06 21:30",
   "next_run": "毎日 20:00",
   "items": [
     {
@@ -2090,6 +2090,69 @@
       "result_label": "発送をもって発表",
       "result_note": "希望カラーはクロスケ。当選者の発表は賞品の発送をもって代えさせていただきます／発送時期の記載なし",
       "url": "https://yomipo.yomiuri.co.jp/present/detail/11213"
+    },
+    {
+      "id": "2026-12-06-01",
+      "date": "2026-12-06",
+      "organizer": "よみぽランド（29日は肉の日）「宮崎牛 ロースステーキ」",
+      "prize": "宮崎牛 ロースステーキ（2枚切り）計340g＋牛脂（リンベル・10,800円）／3人",
+      "category": "食品・お酒",
+      "status": "当落待ち",
+      "deadline": "2026-12-28 23:59",
+      "ship_label": "2027年1月中旬〜下旬頃",
+      "result_label": "発送をもって発表",
+      "result_note": "応募締切後2週間〜1か月後をめどに土日指定で発送（2027年1月中旬〜下旬頃の見込み）",
+      "url": "https://yomipo.yomiuri.co.jp/present/detail/11217"
+    },
+    {
+      "id": "2026-12-06-02",
+      "date": "2026-12-06",
+      "organizer": "よみぽランド「THE 世界の名画 2027年 カレンダー」",
+      "prize": "THE 世界の名画 2027年 カレンダー／10人",
+      "category": "生活雑貨",
+      "status": "当落待ち",
+      "deadline": "2026-12-20 23:59",
+      "result_label": "発送をもって発表",
+      "result_note": "当選者の発表は賞品の発送をもって代えさせていただきます／発送時期の記載なし",
+      "url": "https://yomipo.yomiuri.co.jp/present/detail/11234"
+    },
+    {
+      "id": "2026-12-06-03",
+      "date": "2026-12-06",
+      "organizer": "婦人公論ff倶楽部「パラビオ ＡＣクリーム サイ」",
+      "prize": "パラビオ ＡＣクリーム サイ 30g（33,000円）／1名",
+      "category": "美容・日用品",
+      "status": "当落待ち",
+      "deadline": "2026-12-14 23:59",
+      "ship_label": "2026年12月下旬頃",
+      "result_label": "発送をもって発表",
+      "result_note": "当選者の発表は賞品の発送をもって（12月下旬頃発送予定）",
+      "url": "https://fujinkoron.jp/articles/-/24786"
+    },
+    {
+      "id": "2026-12-06-04",
+      "date": "2026-12-06",
+      "organizer": "婦人公論ff倶楽部「GIVERNY リネンエプロン／ネックストラップ」",
+      "prize": "GIVERNY リネンエプロン／ネックストラップ（12,780円）／3名",
+      "category": "美容・日用品",
+      "status": "当落待ち",
+      "deadline": "2026-12-14 23:59",
+      "ship_label": "2026年12月下旬頃",
+      "result_label": "発送をもって発表",
+      "result_note": "当選者の発表は賞品の発送をもって（12月下旬頃発送予定）",
+      "url": "https://fujinkoron.jp/articles/-/24789"
+    },
+    {
+      "id": "2026-12-06-05",
+      "date": "2026-12-06",
+      "organizer": "JA全農にいがた「アンケートに答えて『ル レクチエ』を当てようキャンペーン 2026」",
+      "prize": "新潟県産 ル レクチエ 2kg／5名",
+      "category": "食品・お酒",
+      "status": "当落待ち",
+      "deadline": "2026-12-06 23:59",
+      "result_label": "発送をもって発表",
+      "result_note": "当選の発表は賞品の発送をもって／発送時期の記載なし",
+      "url": "https://form.ja-group.or.jp/ja0237/rurekuche2026"
     }
   ]
 }
