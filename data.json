@@ -1,6 +1,6 @@
 {
   "site_title": "懸賞応募ダッシュボード",
-  "updated_at": "2026-12-06 21:30",
+  "updated_at": "2026-12-07 21:00",
   "next_run": "毎日 20:00",
   "items": [
     {
@@ -2153,6 +2153,96 @@
       "result_label": "発送をもって発表",
       "result_note": "当選の発表は賞品の発送をもって／発送時期の記載なし",
       "url": "https://form.ja-group.or.jp/ja0237/rurekuche2026"
+    },
+    {
+      "id": "2026-12-07-01",
+      "date": "2026-12-07",
+      "organizer": "CREA WEB（文藝春秋／PGMホテルリゾート沖縄）",
+      "prize": "PGMホテルリゾート沖縄 ペア宿泊券／2組4名",
+      "category": "旅行・宿泊",
+      "status": "当落待ち",
+      "deadline": "2027-02-26 23:59",
+      "result_label": "発送をもって発表",
+      "result_note": "当選の発表は当選者への賞品の発送をもって代えさせていただきます／発送時期の記載なし",
+      "url": "https://crea.bunshun.jp/articles/-/60832"
+    },
+    {
+      "id": "2026-12-07-02",
+      "date": "2026-12-07",
+      "organizer": "CREA WEB（文藝春秋／CREA2027年冬号「贈りもの大賞」）",
+      "prize": "CREA贈りもの大賞2027 ベスト5商品ほか（食品・飲料・日用品など）／10名",
+      "category": "ギフト券・その他",
+      "status": "当落待ち",
+      "deadline": "2027-02-26 23:59",
+      "result_label": "発送をもって発表",
+      "result_note": "当選の発表は当選者への賞品の発送をもって代えさせていただきます／発送時期の記載なし（1人1回限り）",
+      "url": "https://crea.bunshun.jp/articles/-/60807"
+    },
+    {
+      "id": "2026-12-07-03",
+      "date": "2026-12-07",
+      "organizer": "特選街web（リベルタ）「ヘドロトルネード 風呂釜洗浄」",
+      "prize": "ヘドロトルネード 風呂釜洗浄／3名",
+      "category": "生活雑貨",
+      "status": "当落待ち",
+      "deadline": "2026-12-21 12:59",
+      "result_label": "メールで当選通知",
+      "result_note": "当選者にメールで連絡（4日以内の返信が必要）／発送時期の記載なし",
+      "url": "https://tokusengai.com/contact/present"
+    },
+    {
+      "id": "2026-12-07-04",
+      "date": "2026-12-07",
+      "organizer": "キユーピー「おしえて！キユーピー クイズキャンペーン」",
+      "prize": "キユーピー スモールバスタオル（綿50×100cm）／30名",
+      "category": "美容・日用品",
+      "status": "当落待ち",
+      "deadline": "2026-12-21 15:00",
+      "ship_label": "2027年1月下旬",
+      "result_label": "発送をもって発表",
+      "result_approx": true,
+      "result_note": "厳正な抽選のうえ賞品の発送をもって発表（発送は2027年1月下旬予定）／1日1回・期間中何度でも応募可",
+      "url": "https://www.kewpie.co.jp/cp/202611-quiz/"
+    },
+    {
+      "id": "2026-12-07-05",
+      "date": "2026-12-07",
+      "organizer": "東京新聞 冬のプレゼントキャンペーン 2026-2027",
+      "prize": "A賞 JTBトラベルギフト3万円分ほか北海道の銘品 計60名（B賞 JCBギフトカード1万円分3名〜J賞ラーメン8食10名）",
+      "category": "旅行・宿泊",
+      "status": "当落待ち",
+      "deadline": "2027-01-31 23:59",
+      "ship_label": "2027年2月末まで",
+      "result_label": "発送をもって発表",
+      "result_approx": true,
+      "result_note": "当選発表は2027年2月末までに発送をもって代えさせていただきます（受け取り方法等の確認のため事前連絡あり）／お一人さま1回限り",
+      "url": "https://www.tokyo-np.co.jp/koudoku/2026huyu"
+    },
+    {
+      "id": "2026-12-07-06",
+      "date": "2026-12-07",
+      "organizer": "いこーよ（アクトインディ）「日本製マーク家庭紙プレゼント」",
+      "prize": "日本製マークの家庭紙詰め合わせ（段ボール1箱・3,000円相当）／30名",
+      "category": "日用品",
+      "status": "当落待ち",
+      "deadline": "2026-12-24 12:00",
+      "result_label": "発送をもって発表",
+      "result_note": "当選者の発表は賞品の発送をもって代えさせていただきます／発送時期の記載なし",
+      "url": "https://iko-yo.net/articles/26483"
+    },
+    {
+      "id": "2026-12-07-07",
+      "date": "2026-12-07",
+      "organizer": "日本生活協同組合連合会「ヘルシーコープ プレゼントキャンペーン2026」",
+      "prize": "CO・OP商品詰め合わせ（ヘルシーコープ商品）／200名",
+      "category": "食品・お酒",
+      "status": "当落待ち",
+      "deadline": "2026-12-20",
+      "ship_label": "2027年1月下旬頃",
+      "result_label": "発送をもって発表",
+      "result_approx": true,
+      "result_note": "当選発表は賞品の発送に代えさせていただきます（賞品は抽選の上2027年1月下旬ごろ発送予定）",
+      "url": "https://goods.jccu.coop/cp/hccp2026/"
     }
   ]
 }
