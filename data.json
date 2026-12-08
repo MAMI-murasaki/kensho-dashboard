@@ -1,6 +1,6 @@
 {
   "site_title": "懸賞応募ダッシュボード",
-  "updated_at": "2026-12-07 21:00",
+  "updated_at": "2026-12-08 21:00",
   "next_run": "毎日 20:00",
   "items": [
     {
@@ -2243,6 +2243,86 @@
       "result_approx": true,
       "result_note": "当選発表は賞品の発送に代えさせていただきます（賞品は抽選の上2027年1月下旬ごろ発送予定）",
       "url": "https://goods.jccu.coop/cp/hccp2026/"
+    },
+    {
+      "id": "2026-12-08-01",
+      "date": "2026-12-08",
+      "organizer": "よみぽランド（読売新聞／グルメ旅47 滋賀県）",
+      "prize": "近江牛餃子／5名",
+      "category": "食品・お酒",
+      "status": "当落待ち",
+      "deadline": "2027-01-07 23:59",
+      "result_label": "発送をもって発表",
+      "result_note": "当選者の発表は賞品の発送をもって代えさせていただきます／発送時期の記載なし",
+      "url": "https://yomipo.yomiuri.co.jp/present/detail/11277"
+    },
+    {
+      "id": "2026-12-08-02",
+      "date": "2026-12-08",
+      "organizer": "大和ハウス工業「ミニー＠ファンダーランド」プレビューご招待",
+      "prize": "東京ディズニーランド 1デーパスポート（ペア）＋「ミニー＠ファンダーランド」プレビュー鑑賞券（ペア）／10組20名",
+      "category": "テーマパーク・鑑賞",
+      "status": "当落待ち",
+      "deadline": "2026-12-18 23:59",
+      "result_date": "2026-12-21",
+      "result_label": "当選者のみメールで連絡",
+      "ship_label": "2026年12月下旬",
+      "result_approx": true,
+      "result_note": "当選者に2026年12月21日（月）メールで連絡、賞品（簡易書留）は12月下旬頃到着予定／招待日は2027年1月12日（火）・現地までの交通費は自己負担"
+    },
+    {
+      "id": "2026-12-08-03",
+      "date": "2026-12-08",
+      "organizer": "第一三共ヘルスケア「健康美塾」今月のプレゼント",
+      "prize": "ロコベースリペア リップクリーム／10名",
+      "category": "美容・日用品",
+      "status": "当落待ち",
+      "deadline": "2026-12-24 17:00",
+      "ship_label": "2027年1月中旬〜下旬",
+      "result_label": "発送をもって発表",
+      "result_approx": true,
+      "result_note": "当選発表は賞品の発送をもって（発送は締切月の翌月中旬〜1月中下旬予定）",
+      "url": "https://www.daiichisankyo-hc.co.jp/kenko-bijuku/present/"
+    },
+    {
+      "id": "2026-12-08-04",
+      "date": "2026-12-08",
+      "organizer": "藤巻百貨店「今月のプレゼントキャンペーン」",
+      "prize": "星野リゾート宿泊ギフト券 5万円分／2名",
+      "category": "旅行・宿泊",
+      "status": "当落待ち",
+      "deadline": "2026-12-31",
+      "ship_label": "2027年1月下旬〜2月頃",
+      "result_label": "当選者に直接メールで連絡",
+      "result_approx": true,
+      "result_note": "厳正な抽選のうえ当選者に直接メールで連絡、賞品のお渡しは2027年1月下旬〜2月頃予定／WEB応募はメールマガジン登録が条件",
+      "url": "https://fujimaki-select.com/apply.html?id=APPLY6&bno=fb"
+    },
+    {
+      "id": "2026-12-08-05",
+      "date": "2026-12-08",
+      "organizer": "島根県「はじまりの理由を知る 縁起実感キャンペーン」",
+      "prize": "松江しんじ湖温泉 宿泊補助券10,000円分（3名）／Wチャンス 日比谷しまね館お買い物券2,000円分（5名）",
+      "category": "旅行・宿泊",
+      "status": "当落待ち",
+      "deadline": "2026-12-20 23:59",
+      "ship_label": "2027年1月",
+      "result_label": "発送をもって発表",
+      "result_approx": true,
+      "result_note": "当選者の発表は賞品の発送（1月予定）をもって／補助券の利用期限は2027年3月31日",
+      "url": "https://www.kankou-shimane.com/shimaneengi2026/campaign.html"
+    },
+    {
+      "id": "2026-12-08-06",
+      "date": "2026-12-08",
+      "organizer": "美術展ナビ（読売新聞社）三井記念美術館「国宝 雪松図と四季」",
+      "prize": "三井記念美術館「国宝 雪松図と四季」招待券／5組10名",
+      "category": "テーマパーク・鑑賞",
+      "status": "当落待ち",
+      "deadline": "2026-12-15",
+      "result_label": "当選者のみ郵送で連絡",
+      "result_note": "当選された方のみ郵送で連絡／発送時期の記載なし",
+      "url": "https://artexhibition.jp/topics/events/members/20261202-AEJ3053238/"
     }
   ]
 }
