@@ -1,6 +1,6 @@
 {
   "site_title": "懸賞応募ダッシュボード",
-  "updated_at": "2026-12-08 21:00",
+  "updated_at": "2026-12-09 21:00",
   "next_run": "毎日 20:00",
   "items": [
     {
@@ -2323,6 +2323,44 @@
       "result_label": "当選者のみ郵送で連絡",
       "result_note": "当選された方のみ郵送で連絡／発送時期の記載なし",
       "url": "https://artexhibition.jp/topics/events/members/20261202-AEJ3053238/"
+    },
+    {
+      "id": "2026-12-09-01",
+      "date": "2026-12-09",
+      "organizer": "キユーピー「おしえて！キユーピー クイズキャンペーン」",
+      "prize": "キユーピー スモールバスタオル（綿100%・約50×100cm）／30名",
+      "category": "生活雑貨",
+      "status": "当落待ち",
+      "deadline": "2026-12-21 15:00",
+      "ship_label": "2027年1月下旬",
+      "result_label": "発送をもって発表",
+      "result_approx": true,
+      "result_note": "当選者の発表は賞品の発送（2027年1月下旬予定）をもって／1日1回・期間中は何度でも応募可（12/7に続き2回目）",
+      "url": "https://www.kewpie.co.jp/cp/202611-quiz/"
+    },
+    {
+      "id": "2026-12-09-02",
+      "date": "2026-12-09",
+      "organizer": "読売新聞 よみぽランド（読売巨人軍）",
+      "prize": "松井秀喜監督プレーヤーズフェイスタオル（約34×85cm・綿100%）／85名",
+      "category": "生活雑貨",
+      "status": "当落待ち",
+      "deadline": "2027-01-11 23:59",
+      "result_label": "発送をもって発表",
+      "result_note": "当選者の発表は賞品の発送をもって／発送時期の記載なし",
+      "url": "https://yomipo.yomiuri.co.jp/present/detail/11286"
+    },
+    {
+      "id": "2026-12-09-03",
+      "date": "2026-12-09",
+      "organizer": "RIVERET（ny-group／agney*）",
+      "prize": "RIVERET パスタプレート＋スプーンM＋フォークM 特別セット（ホワイト）／10名",
+      "category": "生活雑貨",
+      "status": "当落待ち",
+      "deadline": "2026-12-13 12:00",
+      "result_label": "発送をもって発表",
+      "result_note": "当選者の発表は商品の発送をもって／発送時期の記載なし",
+      "url": "https://ny-group.jp/blogs/news/news-rv20261201"
     }
   ]
 }
