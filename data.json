@@ -1,6 +1,6 @@
 {
  "site_title": "懸賞応募ダッシュボード",
- "updated_at": "2026-12-10 20:55",
+ "updated_at": "2026-12-10 21:05",
  "next_run": "毎日 20:00",
  "items": [
   {
@@ -1437,9 +1437,9 @@
    "prize": "Koshi Inaba LIVE 2027 ～en-DOME～ 8/14(土) 東京ドーム SS席 2枚",
    "category": "テーマパーク・鑑賞",
    "deadline": "2026-11-30",
-   "result_note": "2026-12-10 12:00 抽選結果発表（入金期間 12/10 12:00〜12/19 23:59）",
+   "result_note": "12/10 12:00 一次先行 抽選結果発表 → 落選",
    "slots": "抽選（2枚）",
-   "status": "当落待ち",
+   "status": "落選",
    "url": "https://bz-vermillion.com/en-dome/",
    "result_date": "2026-12-10 12:00",
    "result_label": "抽選結果発表"
@@ -1451,9 +1451,9 @@
    "prize": "Koshi Inaba LIVE 2027 ～en-DOME～ 8/14(土) 東京ドーム S席（第2希望 A席注釈付き）2枚",
    "category": "テーマパーク・鑑賞",
    "deadline": "2026-11-30",
-   "result_note": "2026-12-10 12:00 抽選結果発表（入金期間 12/10 12:00〜12/19 23:59）",
+   "result_note": "12/10 12:00 一次先行 抽選結果発表 → 落選",
    "slots": "抽選（2枚）",
-   "status": "当落待ち",
+   "status": "落選",
    "url": "https://bz-vermillion.com/en-dome/",
    "result_date": "2026-12-10 12:00",
    "result_label": "抽選結果発表"
@@ -1465,9 +1465,9 @@
    "prize": "Koshi Inaba LIVE 2027 ～en-DOME～ 8/15(日) 東京ドーム SS席 2枚",
    "category": "テーマパーク・鑑賞",
    "deadline": "2026-11-30",
-   "result_note": "2026-12-10 12:00 抽選結果発表（入金期間 12/10 12:00〜12/19 23:59）",
+   "result_note": "12/10 12:00 一次先行 抽選結果発表 → 落選",
    "slots": "抽選（2枚）",
-   "status": "当落待ち",
+   "status": "落選",
    "url": "https://bz-vermillion.com/en-dome/",
    "result_date": "2026-12-10 12:00",
    "result_label": "抽選結果発表"
@@ -1479,9 +1479,9 @@
    "prize": "Koshi Inaba LIVE 2027 ～en-DOME～ 8/15(日) 東京ドーム S席（第2希望 A席注釈付き）2枚",
    "category": "テーマパーク・鑑賞",
    "deadline": "2026-11-30",
-   "result_note": "2026-12-10 12:00 抽選結果発表（入金期間 12/10 12:00〜12/19 23:59）",
+   "result_note": "12/10 12:00 一次先行 抽選結果発表 → 当選（S席2枚）／入金期限 12/19 23:59・¥27,250（セブン-イレブン払い・入金待ち）／同行の友人が8/14(土)SS席に当選したため、8/15は見送る可能性あり（未定）",
    "slots": "抽選（2枚）",
-   "status": "当落待ち",
+   "status": "当選",
    "url": "https://bz-vermillion.com/en-dome/",
    "result_date": "2026-12-10 12:00",
    "result_label": "抽選結果発表"
