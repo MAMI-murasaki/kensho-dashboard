@@ -1,6 +1,6 @@
 {
  "site_title": "懸賞応募ダッシュボード",
- "updated_at": "2026-12-11 20:50",
+ "updated_at": "2026-12-12 20:45",
  "next_run": "毎日 20:00",
  "items": [
   {
@@ -2542,6 +2542,129 @@
    "result_label": "当選者のみメールで当選状",
    "result_note": "上映後にジャガモンド斉藤さんのトーク（107分）／当選者のみメール連絡（落選通知なし）／招待のみで賞品発送なし",
    "url": "https://www.cinemacafe.net/article/2026/12/04/114680.html"
+  },
+  {
+   "id": "2026-12-12-01",
+   "date": "2026-12-12",
+   "organizer": "キユーピー",
+   "prize": "キユーピー スモールバスタオル（30名）",
+   "category": "日用品",
+   "status": "当落待ち",
+   "deadline": "2026-12-21",
+   "ship_label": "2027年1月下旬",
+   "result_note": "当選者の発表は賞品の発送をもって（2027年1月下旬発送予定・1日1回応募可）",
+   "url": "https://www.kewpie.co.jp/cp/202611-quiz/"
+  },
+  {
+   "id": "2026-12-12-02",
+   "date": "2026-12-12",
+   "organizer": "美術展ナビ（松岡美術館）",
+   "prize": "「粧い眠る 秋と冬の日本画名品選」招待券（5組10名）",
+   "category": "テーマパーク・鑑賞",
+   "status": "当落待ち",
+   "deadline": "2026-12-19",
+   "result_label": "当選者のみ郵送で連絡",
+   "result_note": "当選された方のみ郵送で連絡／発送時期の記載なし",
+   "url": "https://artexhibition.jp/topics/events/members/20261212-AEJ3057985/"
+  },
+  {
+   "id": "2026-12-12-03",
+   "date": "2026-12-12",
+   "organizer": "旅色プレゼント（御粽司 百波）",
+   "prize": "伊達侯 小箱 _こばこ 極上最中（5名）",
+   "category": "食品・お酒",
+   "status": "当落待ち",
+   "deadline": "2027-01-04",
+   "result_label": "抽選は翌月中・発送は翌々月中",
+   "result_note": "抽選は応募終了月の翌月中、景品発送は翌々月中の予定（2027年2月中旬〜3月中旬頃）",
+   "result_approx": true,
+   "url": "https://campaign.tabiiro.jp/campaigns/uwajima-u-mo261205/"
+  },
+  {
+   "id": "2026-12-12-04",
+   "date": "2026-12-12",
+   "organizer": "旅色プレゼント（仲井農園）",
+   "prize": "鳴門金時 2.5kg ハーフサイズ(並) Lサイズ（10名）",
+   "category": "食品・お酒",
+   "status": "当落待ち",
+   "deadline": "2026-12-24",
+   "result_label": "抽選は翌月中・発送は翌々月中",
+   "result_note": "抽選は応募終了月の翌月中、景品発送は翌々月中の予定（2027年1月中旬抽選・2月中旬頃発送）",
+   "result_approx": true,
+   "url": "https://campaign.tabiiro.jp/campaigns/naruto-nakai-nouen261125/"
+  },
+  {
+   "id": "2026-12-12-05",
+   "date": "2026-12-12",
+   "organizer": "ホテル1899東京（龍名館）",
+   "prize": "朝食付きペア宿泊券 スーペリアダブルB -ENGAWA-（1組2名）",
+   "category": "旅行・宿泊",
+   "status": "当落待ち",
+   "deadline": "2026-12-22",
+   "result_label": "当選通知メール",
+   "result_note": "当選者にメールで通知（12月分の応募締切は12/22 10:00）",
+   "url": "https://1899.jp/1899park/"
+  },
+  {
+   "id": "2026-12-12-06",
+   "date": "2026-12-12",
+   "organizer": "第一三共ヘルスケア（ルル75周年）",
+   "prize": "ルルおかゆ用の茶碗とレンゲセット（25名）",
+   "category": "日用品",
+   "status": "当落待ち",
+   "deadline": "2026-12-23",
+   "ship_label": "2027年1月中",
+   "result_note": "当選者のみ2027年1月中に賞品の発送をもって連絡（応募完了メールなし）",
+   "result_approx": true,
+   "url": "https://www.daiichisankyo-hc.co.jp/site_lulu/lulu-a/75th/"
+  },
+  {
+   "id": "2026-12-12-07",
+   "date": "2026-12-12",
+   "organizer": "茨城をたべよう（ラ・リヴィエ・ドゥ・サーブル）",
+   "prize": "DUO CUBE ～ほしいもショコラ～（3名）",
+   "category": "食品・お酒",
+   "status": "当落待ち",
+   "deadline": "2026-12-20",
+   "result_label": "当選メール",
+   "result_note": "当選メール（@nissenmedix.co.jp）→返送→発送／発送時期の記載なし",
+   "url": "https://www.ibaraki-shokusai.net/present/detail/18399"
+  },
+  {
+   "id": "2026-12-12-08",
+   "date": "2026-12-12",
+   "organizer": "日本ハムマーケティング（ふるさと納税）",
+   "prize": "チーズハンバーグ デミグラスソース 250g×2個（5名）",
+   "category": "食品・お酒",
+   "status": "当落待ち",
+   "deadline": "2026-12-28",
+   "result_label": "当選者のみメールで連絡",
+   "result_note": "当選者のみメールで連絡／当選後レビュー投稿が条件／発送時期の記載なし",
+   "url": "https://www.nipponham-furusato.jp/cp/202612_001"
+  },
+  {
+   "id": "2026-12-12-09",
+   "date": "2026-12-12",
+   "organizer": "おいしい山形推進機構",
+   "prize": "庄内浜の干物5品（5名）",
+   "category": "食品・お酒",
+   "status": "当落待ち",
+   "deadline": "2026-12-31",
+   "result_label": "発送をもって発表",
+   "result_note": "当選者の発表は賞品の発送をもって／発送時期の記載なし",
+   "url": "https://nmai.org/present.html"
+  },
+  {
+   "id": "2026-12-12-10",
+   "date": "2026-12-12",
+   "organizer": "さくらんぼテレビ",
+   "prize": "東北醤油 味どうらくの里5本・かくし味5本 500ml詰め合わせ（5人）",
+   "category": "食品・お酒",
+   "status": "当落待ち",
+   "deadline": "2026-12-14",
+   "result_label": "発送をもって発表",
+   "result_note": "発送をもって発表（賞品ごとに発送時期が異なる）／発送時期の記載なし",
+   "url": "https://www.sakuranbo.co.jp/present/xmas2026/"
   }
  ]
 }
