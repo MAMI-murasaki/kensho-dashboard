@@ -1,6 +1,6 @@
 {
  "site_title": "懸賞応募ダッシュボード",
- "updated_at": "2026-12-14 21:35",
+ "updated_at": "2026-12-15 21:40",
  "next_run": "毎日 20:00",
  "items": [
   {
@@ -2812,6 +2812,63 @@
    "result_label": "当選者のみメールで連絡",
    "result_note": "上映148分＋トークイベント（21:30頃終了予定）／CEメディアハウス会員登録（無料）が必要／当選通知日の記載なし／現地開催のため賞品発送なし",
    "url": "https://www.newsweekjapan.jp/articles/-/342255?display=b"
+  },
+  {
+   "id": "2026-12-15-01",
+   "date": "2026-12-15",
+   "organizer": "MAQUIA（集英社）",
+   "prize": "リファ ミルクプロテインシャンプーロイヤル＆トリートメントロイヤル",
+   "slots": "3名",
+   "category": "美容・コスメ",
+   "status": "当落待ち",
+   "deadline": "2026-12-21 10:00",
+   "ship_label": "2027年1月上旬頃",
+   "result_label": "発送をもって発表",
+   "result_note": "読者プレゼント（Web応募）／発送は2027年1月上旬頃と記事に記載／応募条件にメルマガ「MAQUIA」購読が必要（購読オンに設定）",
+   "url": "https://maquia.hpplus.jp/hair/news/124665/"
+  },
+  {
+   "id": "2026-12-15-02",
+   "date": "2026-12-15",
+   "organizer": "キユーピー",
+   "prize": "キユーピー スモールバスタオル（綿100%・約50×100cm）",
+   "slots": "30名",
+   "category": "日用品",
+   "status": "当落待ち",
+   "deadline": "2026-12-21 15:00",
+   "ship_label": "2027年1月下旬",
+   "result_label": "発送をもって発表",
+   "result_note": "毎日1回挑戦可（12/9から7日連続）／発送は2027年1月下旬予定",
+   "url": "https://www.kewpie.co.jp/cp/202611-quiz/"
+  },
+  {
+   "id": "2026-12-15-03",
+   "date": "2026-12-15",
+   "organizer": "旅色プレゼント（IGA FOODS）",
+   "prize": "塩チーズ背徳の芋けんぴ 國黄 1P（15名）",
+   "slots": "15名",
+   "category": "食品",
+   "status": "当落待ち",
+   "deadline": "2027-01-14",
+   "result_date": "2027-02",
+   "result_approx": true,
+   "result_label": "抽選は応募終了月の翌月中・景品発送は翌々月中",
+   "ship_label": "2027年3月中",
+   "result_note": "当選通知は2027年1月中に登録メールへ／宿泊・配送条件なし",
+   "url": "https://campaign.tabiiro.jp/campaigns/kobe-igafoods261215/"
+  },
+  {
+   "id": "2026-12-15-04",
+   "date": "2026-12-15",
+   "organizer": "でん六",
+   "prize": "56gピーナッツチョコ（20名）",
+   "slots": "20名",
+   "category": "食品",
+   "status": "当落待ち",
+   "deadline": "2026-12-20",
+   "result_label": "発送をもって発表",
+   "result_note": "12月分（月次）／発送時期の記載なし",
+   "url": "https://www.denroku.co.jp/present_info/"
   }
  ]
 }
