@@ -1,6 +1,6 @@
 {
  "site_title": "懸賞応募ダッシュボード",
- "updated_at": "2026-12-15 21:40",
+ "updated_at": "2026-12-16 20:45",
  "next_run": "毎日 20:00",
  "items": [
   {
@@ -354,8 +354,8 @@
    "category": "美容・日用品",
    "deadline": "2026-12-07 17:00",
    "ship_label": "2027年1月中旬頃",
-   "result_note": "当選発表は賞品の発送をもって代え（2027年1月中旬頃発送予定）",
-   "status": "当落待ち",
+   "result_note": "当選発表は賞品の発送をもって代え（2027年1月中旬頃発送予定）／2026-12-16 現物到着（当選）",
+   "status": "当選",
    "url": "https://www.cleandental-campaign2026.jp/otameshi/"
   },
   {
@@ -2869,6 +2869,116 @@
    "result_label": "発送をもって発表",
    "result_note": "12月分（月次）／発送時期の記載なし",
    "url": "https://www.denroku.co.jp/present_info/"
+  },
+  {
+   "id": "2026-12-16-01",
+   "date": "2026-12-16",
+   "organizer": "キユーピー",
+   "prize": "キユーピー スモールバスタオル（綿100%・約50×100cm）",
+   "slots": "30名",
+   "category": "日用品",
+   "status": "当落待ち",
+   "deadline": "2026-12-21 15:00",
+   "ship_label": "2027年1月下旬",
+   "result_label": "発送をもって発表",
+   "result_note": "毎日1回挑戦可（12/9から8日連続）／発送は2027年1月下旬予定",
+   "url": "https://www.kewpie.co.jp/cp/202611-quiz/"
+  },
+  {
+   "id": "2026-12-16-02",
+   "date": "2026-12-16",
+   "organizer": "よみぽランド（読売新聞／グルメ旅47 神奈川県）",
+   "prize": "相模豚 しゃぶしゃぶ肉",
+   "slots": "5人",
+   "category": "食品・お酒",
+   "status": "当落待ち",
+   "deadline": "2027-01-14 23:59",
+   "result_label": "発送をもって発表",
+   "result_note": "発送時期の記載なし",
+   "url": "https://yomipo.yomiuri.co.jp/present/detail/11278"
+  },
+  {
+   "id": "2026-12-16-03",
+   "date": "2026-12-16",
+   "organizer": "婦人公論ff倶楽部（境港観光協会）",
+   "prize": "松葉がにの脚詰め合わせ",
+   "slots": "3名",
+   "category": "食品・お酒",
+   "status": "当落待ち",
+   "deadline": "2027-01-14",
+   "ship_label": "2027年1月下旬",
+   "result_label": "発送をもって発表",
+   "result_note": "冷蔵品で境港市の業者から直送／1月下旬頃発送予定",
+   "url": "https://fujinkoron.jp/articles/-/25180"
+  },
+  {
+   "id": "2026-12-16-04",
+   "date": "2026-12-16",
+   "organizer": "婦人公論ff倶楽部（WMF）",
+   "prize": "フュージョンテック ミネラルプロ ローキャセロール 20cm EM",
+   "slots": "1名",
+   "category": "生活雑貨",
+   "status": "当落待ち",
+   "deadline": "2027-01-14",
+   "ship_label": "2027年1月下旬",
+   "result_label": "発送をもって発表",
+   "result_note": "1月下旬頃発送予定",
+   "url": "https://fujinkoron.jp/articles/-/25181"
+  },
+  {
+   "id": "2026-12-16-05",
+   "date": "2026-12-16",
+   "organizer": "婦人公論ff倶楽部（梅ボーイズ）",
+   "prize": "無添加梅干し2種 紅白ギフト",
+   "slots": "3名",
+   "category": "食品・お酒",
+   "status": "当落待ち",
+   "deadline": "2027-01-14",
+   "ship_label": "2027年1月下旬",
+   "result_label": "発送をもって発表",
+   "result_note": "1月下旬頃発送予定",
+   "url": "https://fujinkoron.jp/articles/-/25182"
+  },
+  {
+   "id": "2026-12-16-06",
+   "date": "2026-12-16",
+   "organizer": "婦人公論ff倶楽部（亀田利三郎薬舗）",
+   "prize": "養生茶 irodori〈琥珀〉＆笑のゆ 未 セット",
+   "slots": "5名",
+   "category": "生活雑貨",
+   "status": "当落待ち",
+   "deadline": "2027-01-14",
+   "ship_label": "2027年1月下旬",
+   "result_label": "発送をもって発表",
+   "result_note": "1月下旬頃発送予定",
+   "url": "https://fujinkoron.jp/articles/-/25183"
+  },
+  {
+   "id": "2026-12-16-07",
+   "date": "2026-12-16",
+   "organizer": "婦人公論ff倶楽部",
+   "prize": "特別展「源氏物語 王朝のかがやき」招待券（東京国立博物館 2027/1/19〜3/14）",
+   "slots": "5組10名",
+   "category": "テーマパーク・鑑賞",
+   "status": "当落待ち",
+   "deadline": "2027-01-14",
+   "ship_label": "2027年1月下旬",
+   "result_label": "発送をもって発表",
+   "result_note": "1月下旬頃発送予定／事前予約不要",
+   "url": "https://fujinkoron.jp/articles/-/25187"
+  },
+  {
+   "id": "2026-12-16-08",
+   "date": "2026-12-16",
+   "organizer": "ムビコレ",
+   "prize": "『コードギアス 星追いのアスパル』先行試写会（希望：2027/1/28 20:00 KADOKAWA神楽座）",
+   "slots": "合計20名",
+   "category": "映画・試写会",
+   "status": "当落待ち",
+   "deadline": "2026-12-22",
+   "result_label": "当選者のみ案内",
+   "result_note": "当選通知日の記載なし／入場者特典ポストカード／現地開催のため賞品発送なし",
+   "url": "https://www.moviecollection.jp/present/318513/"
   }
  ]
 }
