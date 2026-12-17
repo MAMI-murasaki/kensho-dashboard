@@ -1,6 +1,6 @@
 {
  "site_title": "懸賞応募ダッシュボード",
- "updated_at": "2026-12-16 20:45",
+ "updated_at": "2026-12-17 20:20",
  "next_run": "毎日 20:00",
  "items": [
   {
@@ -2979,6 +2979,99 @@
    "result_label": "当選者のみ案内",
    "result_note": "当選通知日の記載なし／入場者特典ポストカード／現地開催のため賞品発送なし",
    "url": "https://www.moviecollection.jp/present/318513/"
+  },
+  {
+   "id": "2026-12-17-01",
+   "date": "2026-12-17",
+   "organizer": "キユーピー「おしえて！キユーピー クイズキャンペーン」",
+   "prize": "キユーピー スモールバスタオル（綿100%・約50×100cm）",
+   "slots": "30名",
+   "category": "生活雑貨",
+   "status": "当落待ち",
+   "deadline": "2026-12-21 15:00",
+   "ship_label": "2027年1月下旬",
+   "result_label": "発送をもって発表",
+   "result_note": "2027年1月下旬発送予定／12/9から9日連続応募",
+   "url": "https://www.kewpie.co.jp/cp/202611-quiz/"
+  },
+  {
+   "id": "2026-12-17-02",
+   "date": "2026-12-17",
+   "organizer": "読売新聞社（世界らん展2027）",
+   "prize": "世界らん展2027 ペアチケット（10組20名）＋Wチャンス賞 2027年読売新聞ディズニーキャラクターデザインカレンダー（50名）",
+   "slots": "10組20名＋50名",
+   "category": "テーマパーク・鑑賞",
+   "status": "当落待ち",
+   "deadline": "2026-12-24 23:59",
+   "result_label": "発送をもって発表",
+   "result_note": "当選発表は賞品の発送をもって／発送時期の記載なし（読売新聞販売店YCまたは事務局から郵送）／会期2027年2月4日〜11日・東京ドームシティ プリズムホール",
+   "url": "https://lp.434381.yomiuri.co.jp/tjdx2612_sekairanten"
+  },
+  {
+   "id": "2026-12-17-03",
+   "date": "2026-12-17",
+   "organizer": "婦人公論ff倶楽部（アコール）",
+   "prize": "AMAMI エプソムソルト（純度99%以上の入浴剤）",
+   "slots": "5名",
+   "category": "美容・日用品",
+   "status": "当落待ち",
+   "deadline": "2027-01-14",
+   "ship_label": "2027年1月下旬",
+   "result_label": "発送をもって発表",
+   "result_note": "1月下旬頃発送予定",
+   "url": "https://fujinkoron.jp/articles/-/25186"
+  },
+  {
+   "id": "2026-12-17-04",
+   "date": "2026-12-17",
+   "organizer": "婦人公論ff倶楽部（原田商店）",
+   "prize": "サイレントキャンディ 3本セット",
+   "slots": "5名",
+   "category": "食品・お酒",
+   "status": "当落待ち",
+   "deadline": "2027-01-14",
+   "ship_label": "2027年1月下旬",
+   "result_label": "発送をもって発表",
+   "result_note": "1月下旬頃発送予定",
+   "url": "https://fujinkoron.jp/articles/-/25185"
+  },
+  {
+   "id": "2026-12-17-05",
+   "date": "2026-12-17",
+   "organizer": "婦人公論ff倶楽部（HANA・BIYORI）",
+   "prize": "HANA・BIYORI 花景の湯 入館ご招待券（よみうりランド隣接・稲城市）",
+   "slots": "5組10名",
+   "category": "テーマパーク・鑑賞",
+   "status": "当落待ち",
+   "deadline": "2027-01-14",
+   "ship_label": "2027年1月下旬",
+   "result_label": "発送をもって発表",
+   "result_note": "1月下旬頃発送予定",
+   "url": "https://fujinkoron.jp/articles/-/16957"
+  },
+  {
+   "id": "2026-12-17-06",
+   "date": "2026-12-17",
+   "organizer": "特選街web（ビックカメラ）",
+   "prize": "ホットブランケット『Nightfall Café』（リネンベージュ）",
+   "slots": "2名",
+   "category": "家電・生活",
+   "status": "当落待ち",
+   "deadline": "2026-12-28 12:59",
+   "result_label": "当選メールで発表",
+   "result_note": "当選者発表はtokusengai.comからのメール送信をもって（4日以内の返信がないと無効）／発送時期の記載なし",
+   "url": "https://tokusengai.com/contact/present"
+  },
+  {
+   "id": "2026-12-14-9090",
+   "date": "2026-12-14",
+   "organizer": "9090×ちいかわ（ZeroBase渋谷 POPUP）",
+   "prize": "ZeroBase渋谷 POPUP 入場（2027年1月12日(火) 11:00〜21:00／整理番号103・呼出目安12:00）",
+   "slots": "1次抽選",
+   "category": "テーマパーク・鑑賞",
+   "status": "当選",
+   "result_note": "2026-12-14 本人申込（本人の申込のため代行応募ではない）／2026-12-16 1次抽選 当選発表／当日は整理番号順の入場・呼出目安12:00",
+   "url": "https://yz-store.com/pages/9090-chiikawa"
   }
  ]
 }
