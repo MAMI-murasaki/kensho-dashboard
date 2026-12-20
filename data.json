@@ -1,6 +1,6 @@
 {
  "site_title": "懸賞応募ダッシュボード",
- "updated_at": "2026-12-19 20:35",
+ "updated_at": "2026-12-20 20:50",
  "next_run": "毎日 20:00",
  "items": [
   {
@@ -1479,7 +1479,7 @@
    "prize": "Koshi Inaba LIVE 2027 ～en-DOME～ 8/15(日) 東京ドーム S席（第2希望 A席注釈付き）2枚",
    "category": "テーマパーク・鑑賞",
    "deadline": "2026-11-30",
-   "result_note": "12/10 12:00 一次先行 抽選結果発表 → 当選（S席2枚）／入金期限 12/19 23:59・¥27,250（セブン-イレブン払い・入金待ち）／同行の友人が8/14(土)SS席に当選したため、8/15は見送る可能性あり（未定）",
+   "result_note": "12/10 12:00 一次先行 抽選結果発表 → 当選（S席2枚）／¥27,250（セブン-イレブン払い・申込番号 32866531777500）入金済み（12/19支払い・入金期限 12/19 23:59）／同行の友人が8/14(土)SS席に当選したため、8/15は見送る可能性あり（未定）",
    "slots": "抽選（2枚）",
    "status": "当選",
    "url": "https://bz-vermillion.com/en-dome/",
@@ -3337,6 +3337,100 @@
    "result_label": "発送をもって発表",
    "result_note": "発送をもって発表／発送時期の記載なし",
    "url": "https://apron-web.jp/entry/present/27264/"
+  },
+  {
+   "id": "2026-12-20-01",
+   "date": "2026-12-20",
+   "organizer": "キユーピー「おしえて！キユーピー クイズキャンペーン」",
+   "prize": "キユーピー スモールバスタオル（綿100%・約50×100cm）",
+   "slots": "30名",
+   "category": "生活雑貨",
+   "status": "当落待ち",
+   "deadline": "2026-12-21 15:00",
+   "ship_label": "2027年1月下旬",
+   "result_label": "発送をもって発表",
+   "result_note": "2027年1月下旬発送予定／12/9から12日連続応募",
+   "url": "https://www.kewpie.co.jp/cp/202611-quiz/"
+  },
+  {
+   "id": "2026-12-20-02",
+   "date": "2026-12-20",
+   "organizer": "ヤマモリ「マイベストチョイスアワード 釜めしの素部門 第1弾」",
+   "prize": "釜めしの素セット（1位の釜めしの素1点・今後食べてみたい1点・新商品4品）",
+   "slots": "30名",
+   "category": "食品・お酒",
+   "status": "当落待ち",
+   "deadline": "2026-12-23 23:59",
+   "ship_label": "2027年1月上旬",
+   "result_label": "発送をもって発表",
+   "result_note": "2027年1月上旬発送予定／発送をもって発表／お一人様1回限り",
+   "url": "https://yamamori-official-ecshop.jp/pages/award_kamameshi01"
+  },
+  {
+   "id": "2026-12-20-03",
+   "date": "2026-12-20",
+   "organizer": "JA長野県「長野県のおいしい！プレゼント」（JA松本ハイランド）",
+   "prize": "JA松本ハイランドのナガイモ 約5kg（土付き・もみ殻入り）",
+   "slots": "4名",
+   "category": "食品・お酒",
+   "status": "当落待ち",
+   "deadline": "2026-12-22 23:59",
+   "result_label": "次号の同企画記事で発表",
+   "result_note": "当選者は次号の同企画記事で都道府県・市町村名とイニシャルを公開（発送時期の記載なし）／お一人様1回限り",
+   "url": "https://oishii.iijan.or.jp/present"
+  },
+  {
+   "id": "2026-12-20-04",
+   "date": "2026-12-20",
+   "organizer": "一般社団法人JBRC「小型充電式電池リサイクル プレゼントキャンペーン 2026」",
+   "prize": "JCB商品券 1万円分",
+   "slots": "50名",
+   "category": "ギフト券・その他",
+   "status": "当落待ち",
+   "deadline": "2027-02-28 23:59",
+   "ship_label": "2027年3月下旬",
+   "result_label": "発送をもって発表",
+   "result_note": "2027年3月下旬発送予定／発送をもって発表／お一人様1口限り",
+   "url": "https://www.jbrc-mob.com/campaign/"
+  },
+  {
+   "id": "2026-12-20-05",
+   "date": "2026-12-20",
+   "organizer": "今治タオル公式オンラインストア「12月のプレゼント」",
+   "prize": "BLUEVERA バスタオル＆ウォッシュタオル 2枚入り（色はおまかせ）",
+   "slots": "2名",
+   "category": "生活雑貨",
+   "status": "当落待ち",
+   "deadline": "2026-12-31 23:59",
+   "result_label": "当選者へメールで連絡",
+   "result_note": "当選者にはメールで連絡（発送時期の記載なし）",
+   "url": "https://www.imabaritowel.jp/wp/?page_id=5738"
+  },
+  {
+   "id": "2026-12-20-06",
+   "date": "2026-12-20",
+   "organizer": "東急ホテルズ＆リゾーツ（comforts.jp）",
+   "prize": "THE HOTEL HIGASHIYAMA KYOTO TOKYU ランチコースお食事券",
+   "slots": "1組2名",
+   "category": "テーマパーク・鑑賞",
+   "status": "当落待ち",
+   "deadline": "2027-01-31 23:59",
+   "result_label": "当選者へ連絡",
+   "result_note": "当選者への連絡時期の記載を確認できず／除外日あり／京都・東山（京フレンチ『ナナノイチ』）",
+   "url": "https://www.comforts.jp/travel/30244/"
+  },
+  {
+   "id": "2026-12-20-07",
+   "date": "2026-12-20",
+   "organizer": "CureApp×オムロン ヘルスケア「血圧おみくじキャンペーン」",
+   "prize": "オムロン 上腕式血圧計 HEM-7126",
+   "slots": "10名",
+   "category": "家電・生活",
+   "status": "当落待ち",
+   "deadline": "2027-01-29 23:59",
+   "result_label": "当選者へメールで連絡",
+   "result_note": "当選者にのみ終了後にメールで連絡（発送時期の記載なし）／W賞 減塩宿坊体験2名（希望は血圧計①）／応募者全員に血圧計割引案内",
+   "url": "https://cureapp.co.jp/productsite/ht/media/genen-omikuji/"
   }
  ]
 }
