@@ -1,6 +1,6 @@
 {
   "site_title": "懸賞応募ダッシュボード",
-  "updated_at": "2026-12-26 20:55",
+  "updated_at": "2026-12-27 20:45",
   "next_run": "毎日 20:00",
   "items": [
     {
@@ -4147,6 +4147,125 @@
       "result_label": "当選者へメール連絡",
       "result_note": "当選された方にはメールでお知らせ（発送時期の記載なし）／アンケート回答で応募・会員登録不要・おひとり様1回限り",
       "url": "https://cosmerepo.jp/brand/campaign-detail/20/517"
+    },
+    {
+      "id": "2026-12-27-01",
+      "date": "2026-12-27",
+      "organizer": "キユーピー「おしえて！キユーピー クイズキャンペーン」（2026年12月21日〜）",
+      "prize": "キユーピー エプロン（赤）",
+      "slots": "30名",
+      "category": "生活雑貨",
+      "status": "当落待ち",
+      "deadline": "2027-02-02 15:00",
+      "ship_label": "2027年3月上旬",
+      "result_label": "発送をもって発表",
+      "result_note": "当選者の発表は賞品の発送をもって／発送は2027年3月上旬予定（毎日1人1回・12/27分・クイズ3問全問正解）",
+      "result_approx": true,
+      "url": "https://www.kewpie.co.jp/cp/202612-quiz/"
+    },
+    {
+      "id": "2026-12-27-02",
+      "date": "2026-12-27",
+      "organizer": "美術展ナビ（読売新聞社）「【2組4名限定】サントリー美術館『法華経の美術――つくるとは、願うこと』招待券プレゼント」",
+      "prize": "サントリー美術館「法華経の美術――つくるとは、願うこと」招待券（ペア）",
+      "slots": "2組4名",
+      "category": "テーマパーク・鑑賞",
+      "status": "当落待ち",
+      "deadline": "2027-01-03",
+      "result_label": "発送をもって発表",
+      "result_note": "当選者の発表は発送をもって（発送時期の記載なし）／読売IDでログイン・お一人様1回限り／2026.12.27新着",
+      "url": "https://artexhibition.jp/topics/events/members/20261224-AEJ3069683/"
+    },
+    {
+      "id": "2026-12-27-03",
+      "date": "2026-12-27",
+      "organizer": "サラダカフェ（ケンコーマヨネーズ）「玉子焼きに関するアンケート」",
+      "prize": "RANGEMATE WIDE with STEAMER 1名・OXOタテ型ピーラー 3名・ドレッシング3本セット 8名",
+      "slots": "12名（3賞品合計）",
+      "category": "食品・お酒",
+      "status": "当落待ち",
+      "deadline": "2027-01-03",
+      "result_label": "発送をもって発表",
+      "result_note": "当選者の発表は賞品の発送をもって（発送時期の記載なし）／アンケート15問回答・会員登録不要",
+      "url": "https://www.salad-cafe.com/info_0380_202612_form/"
+    },
+    {
+      "id": "2026-12-27-04",
+      "date": "2026-12-27",
+      "organizer": "茨城をたべよう 第626回プレゼント企画（茨城県いちご経営研究会）",
+      "prize": "茨城県産イチゴ2パック入り1箱（いばらキッス・ひたち姫・とちおとめのいずれか）",
+      "slots": "15名（各5名）",
+      "category": "食品・お酒",
+      "status": "当落待ち",
+      "deadline": "2027-01-03",
+      "result_label": "当選者へメール",
+      "result_note": "当選者へメール（@nissenmedix.co.jp）→返送→発送（発送時期の記載なし）／クイズ正解「サクサク」・品種は選べない",
+      "url": "https://www.ibaraki-shokusai.net/present/detail/18400"
+    },
+    {
+      "id": "2026-12-27-05",
+      "date": "2026-12-27",
+      "organizer": "BS朝日「そこに山があるから」12月の番組プレゼント",
+      "prize": "マムート「マクン 2.0 ソフトシェル フーデッド ジャケット」（Mサイズ）",
+      "slots": "5名",
+      "category": "生活雑貨",
+      "status": "当落待ち",
+      "deadline": "2026-12-31 23:59",
+      "result_label": "発送をもって発表",
+      "result_note": "当選者の発表は賞品の発送をもって（発送時期の記載なし）／WEBフォーム応募",
+      "url": "https://www.bs-asahi.co.jp/sokoyama/present/20261201/"
+    },
+    {
+      "id": "2026-12-27-06",
+      "date": "2026-12-27",
+      "organizer": "RADIO BERRY（エフエム栃木）「大感謝祭2026 SPECIAL」",
+      "prize": "【5】栃木県食肉消費対策協議会 栃木県産「和豚もちぶた」しゃぶしゃぶ用500g",
+      "slots": "20名",
+      "category": "食品・お酒",
+      "status": "当落待ち",
+      "deadline": "2026-12-31",
+      "result_label": "発送をもって発表",
+      "result_note": "当選者の発表は賞品の発送をもって（発送時期の記載なし・クール宅急便）／会員登録不要",
+      "url": "https://www.berry.co.jp/daikanshasai/form01/"
+    },
+    {
+      "id": "2026-12-27-07",
+      "date": "2026-12-27",
+      "organizer": "中日新聞Web「LEGENDS MATCH 2026 名場面タオル」",
+      "prize": "LEGENDS MATCH 2026 名場面タオル（2007年11月1日 53年ぶりに日本一）",
+      "slots": "3名",
+      "category": "生活雑貨",
+      "status": "当落待ち",
+      "deadline": "2027-01-03 23:59",
+      "result_label": "発送をもって発表",
+      "result_note": "当選者の発表は賞品の発送をもって（発送時期の記載なし）／会員登録不要のゲスト応募フォーム",
+      "url": "https://plus.chunichi.co.jp/present/article/73/25991/"
+    },
+    {
+      "id": "2026-12-27-08",
+      "date": "2026-12-27",
+      "organizer": "JA伊万里「ホームページプレゼントコーナー」12月",
+      "prize": "家族団らんで夕食を！「牛もつ鍋セット」",
+      "slots": "3名",
+      "category": "食品・お酒",
+      "status": "当落待ち",
+      "deadline": "2026-12-31",
+      "result_label": "発送をもって発表",
+      "result_note": "当選発表はJA伊万里ホームページ・当選者へ連絡（発送時期の記載なし）／ホームページの感想を添えて応募・会員登録不要",
+      "url": "https://jaimari.saga-ja.jp/present/"
+    },
+    {
+      "id": "2026-12-27-09",
+      "date": "2026-12-27",
+      "organizer": "FARM STATION FUKUOKA（福岡県農林水産物ブランド化推進協議会）「クイズ＆プレゼント」12月",
+      "prize": "八女電照菊のブーケ",
+      "slots": "5名",
+      "category": "生活雑貨",
+      "status": "当落待ち",
+      "deadline": "2026-12-31",
+      "result_label": "発送をもって発表",
+      "result_note": "当選者の発表は賞品の発送をもって（発送時期の記載なし）／クイズ2問正解（電照菊・キウイ「甘うぃ」）・応募は1人1回",
+      "url": "https://www.fs-fukuoka.com/enjoy/present"
     }
   ]
 }
