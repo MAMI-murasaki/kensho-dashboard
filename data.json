@@ -1,6 +1,6 @@
 {
   "site_title": "懸賞応募ダッシュボード",
-  "updated_at": "2026-12-28 20:45",
+  "updated_at": "2026-12-29 07:41",
   "next_run": "毎日 20:00",
   "items": [
     {
@@ -3256,6 +3256,32 @@
       "result_label": "発送をもって発表",
       "result_note": "発送時期の記載なし／色はランダム／お一人様1回限り",
       "url": "https://crea.bunshun.jp/articles/-/61133"
+    },
+    {
+      "id": "2026-12-18-15",
+      "date": "2026-12-18",
+      "organizer": "d ticket（B'z PARTY会員先行）",
+      "prize": "docomo presents THE MUSIC STADIUM 2027 4/17(土) 国立競技場（B'z / ちゃんみな / HANA）",
+      "category": "テーマパーク・鑑賞",
+      "result_note": "2026/12/25 当落確認（落選）",
+      "slots": "抽選",
+      "status": "落選",
+      "url": "https://ssw.web.docomo.ne.jp/ticket/themusicstadium2027/",
+      "result_date": "2026-12-25",
+      "result_label": "当落発表"
+    },
+    {
+      "id": "2026-12-18-16",
+      "date": "2026-12-18",
+      "organizer": "d ticket（B'z PARTY会員先行）",
+      "prize": "docomo presents THE MUSIC STADIUM 2027 4/18(日) 国立競技場（B'z / SUPER BEAVER）指定席 2枚",
+      "category": "テーマパーク・鑑賞",
+      "result_note": "2026/12/25 当落確認（指定席2枚当選）／12/26入金済み（電子チケット）",
+      "slots": "抽選（2枚）",
+      "status": "当選",
+      "url": "https://ssw.web.docomo.ne.jp/ticket/themusicstadium2027/",
+      "result_date": "2026-12-25",
+      "result_label": "当落発表"
     },
     {
       "id": "2026-12-19-01",
