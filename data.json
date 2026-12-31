@@ -1,6 +1,6 @@
 {
   "site_title": "懸賞応募ダッシュボード",
-  "updated_at": "2026-12-30 20:30",
+  "updated_at": "2026-12-31 20:45",
   "next_run": "毎日 20:00",
   "items": [
     {
@@ -4679,6 +4679,139 @@
       "result_label": "当選者のみメールで連絡",
       "result_note": "交通安全診断（4問）参加後にメールアドレスで応募・自動的にWチャンス賞の抽選対象／当選の場合のみ応募期間終了後にメールでお知らせ（当選フォームより必要事項入力）／発送時期の記載なし",
       "url": "https://jakyosai-safety.jp/"
+    },
+    {
+      "id": "2026-12-31-01",
+      "date": "2026-12-31",
+      "organizer": "GAORA「大正製薬 トリニティーライン Hazumie -はずみへ- エッセンスジェル」プレゼントキャンペーン",
+      "prize": "トリニティーライン Hazumie エッセンスジェル 60g 3本セット／341名",
+      "slots": "341名",
+      "category": "美容・コスメ",
+      "status": "当落待ち",
+      "deadline": "2026-12-31 23:59",
+      "result_label": "発送をもって発表",
+      "result_note": "当選者の発表は賞品の発送をもって（発送時期の記載なし）／お一人様1回限り",
+      "url": "https://www.gaora.co.jp/present/form/716"
+    },
+    {
+      "id": "2026-12-31-02",
+      "date": "2026-12-31",
+      "organizer": "RCC CLUB（RCC放送）『株式会社コーセー ときめきショッピング』クイズキャンペーン",
+      "prize": "ウォンツで使えるJCBギフトカード券1,000円分／25名",
+      "slots": "25名",
+      "category": "ギフト券・その他",
+      "status": "当落待ち",
+      "deadline": "2026-12-31",
+      "result_note": "ONE BY KOSÉについてのクイズ（答え：セラミド）正解者から抽選25名／当選連絡・発送時期の記載なし",
+      "url": "https://club.rcc.jp/campaigns/d4ee42b8-c996-4f07-ad26-106a4e76b0e9"
+    },
+    {
+      "id": "2026-12-31-03",
+      "date": "2026-12-31",
+      "organizer": "岩手県広聴広報課「いわてグラフ」第798号 読者アンケート＆プレゼント",
+      "prize": "Bコース 二子さといもサクサクもっちりタルト／5名（Aコース 岩手県産キューブ米2種・4名）",
+      "slots": "Bコース5名",
+      "category": "食品・お酒",
+      "status": "当落待ち",
+      "deadline": "2026-12-31 23:59",
+      "ship_label": "2027年2月末頃",
+      "result_label": "発送をもって発表",
+      "result_note": "当選者の発表は商品の発送（2月末頃）をもって／岩手県電子申請・届出サービスで応募",
+      "url": "https://apply.e-tumo.jp/pref-iwate-u/offer/offerList_detail?tempSeq=12204"
+    },
+    {
+      "id": "2026-12-31-04",
+      "date": "2026-12-31",
+      "organizer": "岩崎書店「2026年12月 HPプレゼント」",
+      "prize": "絵本『つぶつぶいちごちゃん』／3名",
+      "slots": "3名",
+      "category": "その他",
+      "status": "当落待ち",
+      "deadline": "2026-12-31 23:59",
+      "result_label": "翌月上旬にページで当選発表",
+      "result_note": "当選の発表は翌月上旬にページにてお知らせ（発送時期の記載なし）／Googleフォームで応募・以前応募した方も毎月応募可",
+      "url": "https://www.iwasakishoten.co.jp/news/n10706.html"
+    },
+    {
+      "id": "2026-12-31-05",
+      "date": "2026-12-31",
+      "organizer": "キユーピー「kewpie ID会員限定 宝塚歌劇ご招待キャンペーン」",
+      "prize": "Bコース 東京宝塚劇場 月組公演（2027/2/27 11:00）S席 ペア招待／20組40名（Aコース 宝塚大劇場 宙組 20組40名・Cコース キユーピー商品詰め合わせ50名）",
+      "slots": "Bコース20組40名",
+      "category": "テーマパーク・鑑賞",
+      "status": "当落待ち",
+      "deadline": "2027-01-08 15:00",
+      "ship_label": "2027年2月上旬",
+      "result_label": "発送をもって発表",
+      "result_note": "当選者の発表は賞品の発送（2027年2月上旬予定）をもって／kewpie ID会員登録（無料）のうえ応募・お一人様1回",
+      "url": "https://www.kewpie.co.jp/cp/202612-kewpieid-takaraduka/"
+    },
+    {
+      "id": "2026-12-31-06",
+      "date": "2026-12-31",
+      "organizer": "藤巻百貨店／DOPE&DRAKKAR「パイソンシェルウォレット」プレゼントキャンペーン登録",
+      "prize": "パイソンシェルウォレット ロング＋ミニ セット（NATURAL）／1名",
+      "slots": "1名",
+      "category": "生活雑貨",
+      "status": "当落待ち",
+      "deadline": "2027-01-21 23:59",
+      "result_label": "当選者に直接メールで連絡",
+      "result_note": "当選者に直接メールで連絡・賞品のお届けは抽選後1か月程度（発送時期の記載なし）／DOPE&DRAKKAR無料メールマガジン登録が応募条件",
+      "url": "https://fujimaki-select.com/apply.html?id=APPLY22"
+    },
+    {
+      "id": "2026-12-31-07",
+      "date": "2026-12-31",
+      "organizer": "小江戸川越七福神めぐり霊場会「オリジナル七福神グッズプレゼント2027」",
+      "prize": "オリジナル手ぬぐい（開運七福神）／30名",
+      "slots": "30名",
+      "category": "生活雑貨",
+      "status": "当落待ち",
+      "deadline": "2027-01-15",
+      "result_date": "2027-01-23",
+      "result_label": "2027年1月23日（土）プレゼントページ上で当選発表",
+      "result_note": "当選発表は2027年1月23日（土）にプレゼントページ上で発表／発送時期の記載なし／アンケート欄に感想の記入が必須",
+      "url": "https://kawagoe.com/7fukujin/present.html"
+    },
+    {
+      "id": "2026-12-31-08",
+      "date": "2026-12-31",
+      "organizer": "JAグループ（JA共済連）「JA特産品プレゼントキャンペーン」第2期",
+      "prize": "JA特産品 5,000円相当／100名（Wチャンス ニッポンエールご当地グミ10袋詰め合わせ 150名）",
+      "slots": "100名",
+      "category": "食品・お酒",
+      "status": "当落待ち",
+      "deadline": "2027-02-28 23:59",
+      "result_label": "当選通知メール",
+      "result_note": "当選者の発表は当選通知メールの送信をもって（発送時期の記載なし）／第2期 2026/12/1〜2027/2/28・各期お一人様1回・JAからのメール配信あり",
+      "url": "https://kurashipj.ja-kyosai.or.jp/tokusan_gift_tajima"
+    },
+    {
+      "id": "2026-12-31-09",
+      "date": "2026-12-31",
+      "organizer": "MAQUIA（集英社）読者プレゼント メゾン マルジェラ フレグランス",
+      "prize": "メゾン マルジェラ フレグランス「レプリカ オードトワレ レイジーサンデー モーニング（PRINT SHOP）」100ml／2名",
+      "slots": "2名",
+      "category": "美容・コスメ",
+      "status": "当落待ち",
+      "deadline": "2027-01-04 10:00",
+      "ship_label": "2027年1月下旬頃",
+      "result_label": "発送をもって発表",
+      "result_note": "当選者の発表は賞品の発送（2027年1月下旬頃発送予定）をもって／集英社女性誌ポータル会員＋メルマガ「MAQUIA」登録が必要",
+      "url": "https://maquia.hpplus.jp/body/news/125014/"
+    },
+    {
+      "id": "2026-12-31-10",
+      "date": "2026-12-31",
+      "organizer": "テレビ大阪（クラブTVO）「劇場版 40までにしたい10のこと」ムビチケプレゼント",
+      "prize": "「劇場版 40までにしたい10のこと」ムビチケ／5組10名",
+      "slots": "5組10名",
+      "category": "映画・試写会",
+      "status": "当落待ち",
+      "deadline": "2027-01-03 23:59",
+      "result_label": "発送をもって発表",
+      "result_note": "当選者の発表は賞品の発送をもって（発送時期の記載なし）／クラブTVO会員登録（無料）で応募完了・応募は1人1回",
+      "url": "https://club.tv-osaka.co.jp/present/?presentID=0000001214&presentKey=h5728567984r5948"
     }
   ]
 }
